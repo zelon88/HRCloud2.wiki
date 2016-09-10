@@ -15,4 +15,4 @@ Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.gith
 
 [Unoconv by dagwieera] (https://github.com/dagwieers/unoconv)
 
-HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the ]Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt) and agree to all of the licenses to each of the dependencies as you are installing each dependency. 
+HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the [Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt) and agree to all of the licenses to each of the dependencies as you are installing each dependency. 
