@@ -1,0 +1,8 @@
+Welcome to the HRCloud2 wiki!
+
+
+Here you should be able to find some information about the HRCloud2 Personal Cloud Platform. 
+
+Beginners should read the following documents during preperations for installing and configuring HRCloud2.
+[How to install HRCloud2] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)
+
