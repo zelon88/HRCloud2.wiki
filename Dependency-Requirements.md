@@ -61,7 +61,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 20. [thetaexif] (https://pypi.python.org/pypi/thetaexif)
 
 
-21. [SetupTools] https://setuptools.readthedocs.io/en/latest/)
+21. [SetupTools] (https://setuptools.readthedocs.io/en/latest/)
 
 
 22. [Scikit-Learn] (http://scikit-learn.org/stable/)
