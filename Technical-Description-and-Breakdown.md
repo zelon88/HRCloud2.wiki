@@ -2,6 +2,8 @@ HRCloud2 runs in a web server envirooment. Therefore HRCloud2 requires, at minim
 
 
 --HOW IT WORKS--
+
+
 HRCloud2 takes in multiple user uploaded files at a time and places them in whatever directory is specified in the "config.php" file. The $CloudLoc could be any local/network drive or device-storage attached to the server so long as the server's "www-data" usergroup has read and write access to the $CloudLoc. This means that it is possible for HRCloud2 to situate your user storage directories on specified RAID arrays, external storage, removable storage, or whatever else suits the needs of the end-user. 
 
 
