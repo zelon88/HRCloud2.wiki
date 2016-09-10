@@ -4,7 +4,7 @@ HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 P
 Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.github.com/zelon88), HRCloud2 also incorporates several other open-source projects that were modified specifically for use in the HRCloud2 platform. Those projects include:
 
 
-[HRAI, HRConvert2, and HRCloud2 by Justin Grimes] {http://www.github.com/zelon88)
+[HRAI, HRConvert2, and HRCloud2 by Justin Grimes] (http://www.github.com/zelon88)
 
 
 [Display_Directory_Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)
@@ -15,7 +15,9 @@ Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.gith
 
 [Unoconv by dagwieera] (https://github.com/dagwieers/unoconv)
 
-HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the "[Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)" and agree to all of the licenses to each dependency. 
+
+HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the "[Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)" and agree to all of the licenses to each dependency. For more information about each dependency see the official "[Dependency Requirements] (https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)."
+
 
 For a more detailed breakdown at how HRCloud2 works, see "[How HRCloud2 works - Technical Description & Breakdown] (https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)."
 
