@@ -13,7 +13,7 @@ Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.gith
 ["Kickass Document Scanner" by Adrian Rosebrock] (http://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
 
 
-[Unoconv by dagwieera] (https://github.com/dagwieers/unoconv)
+[Unoconv by dagwieers] (https://github.com/dagwieers/unoconv)
 
 
 HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the "[Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)" and agree to all of the licenses to each dependency. For more information about each dependency see the official "[Dependency Requirements] (https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)."
