@@ -9,3 +9,6 @@ Beginners should read the following documents during preperations for installing
 
 [How to install HRCloud2] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)
 
+
+[How it works - Technical Description & Breakdown] (https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
+
