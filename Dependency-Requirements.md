@@ -76,7 +76,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 25. [WordPress] (https://wordpress.org/)
 
 
-The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2.
+The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and DO NOT need be installed separately.)
 
 
 1. "[Display Styled Directory-Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)"
