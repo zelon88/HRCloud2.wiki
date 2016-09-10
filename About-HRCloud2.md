@@ -7,7 +7,7 @@ Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.gith
 [HRAI, HRConvert2, and HRCloud2 by Justin Grimes] (http://www.github.com/zelon88)
 
 
-[Display_Directory_Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)
+["Display Styled Directory Contents" by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)
 
 
 ["Kickass Document Scanner" by Adrian Rosebrock] (http://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
