@@ -1,0 +1,18 @@
+HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 PC the ability to securely host, handle, and manupulate their files from home. 
+
+
+Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.github.com/zelon88), HRCloud2 also incorporates several other open-source projects that were modified specifically for use in the HRCloud2 platform. Those projects include:
+
+
+[HRAI, HRConvert2, and HRCloud2 by Justin Grimes] {http://www.github.com/zelon88)
+
+
+[Display_Directory_Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)
+
+
+["Kickass Document Scanner" by Adrian Rosebrock] (http://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
+
+
+[Unoconv by dagwieera] (https://github.com/dagwieers/unoconv)
+
+HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the ]Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt) and agree to all of the licenses to each of the dependencies as you are installing each dependency. 
