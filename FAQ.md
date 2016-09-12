@@ -11,10 +11,10 @@ Q: What kind of computer should I install HRCloud2 onto?
 
 
 Q: How does HRCloud2 help me gain access to my data from anywhere?
-A: When installed and setup to be externally accessible (with port forwarding / static NAT / reverse proxying) you will be able to visit your domain or IPv4 in any browser to login and view/modify the contents of your Cloud. No matter what device you're using you will have the full power and authority of your HRCloud2 server at your fingertips. Upload and convert sensitive or personal information without breaking work regulations or compromising security. Your Cloud means your rules!
+>A: When installed and setup to be externally accessible (with port forwarding / static NAT / reverse proxying) you will be able to visit your domain or IPv4 in any browser to login and view/modify the contents of your Cloud. No matter what device you're using you will have the full power and authority of your HRCloud2 server at your fingertips. Upload and convert sensitive or personal information without breaking work regulations or compromising security. Your Cloud means your rules!
 
 Q: Does HRCloud2 use or connect to any 3rd party servers?
-A: If Virus Scanning is enabled in "config.php" HRCloud2 will connect to ClamAV servers to download anti-virus definition updates. Other than that HRCloud2 WILL NEVER connect to ANY 3rd party servers. 
+>A: If Virus Scanning is enabled in "config.php" HRCloud2 will connect to ClamAV servers to download anti-virus definition updates. Other than that HRCloud2 WILL NEVER connect to ANY 3rd party servers. 
 
 
 Q: Can my friends store their data on my HRCloud2 server?
