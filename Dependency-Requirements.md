@@ -25,7 +25,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 8. [Unoconv - by Dagwieers] (https://github.com/dagwieers/unoconv)
 
 
-9. [pdftotext (part of poppler-utils] (http://linux.die.net/man/1/pdftotext)
+9. [pdftotext] (part of poppler-utils) (http://linux.die.net/man/1/pdftotext)
 
 
 10. [RAR] (http://www.rarlab.com/download.htm)
