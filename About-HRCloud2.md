@@ -1,4 +1,4 @@
-HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 PC the ability to securely host, handle, and manipulate their files from home. 
+HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 PC the ability to securely host, handle, and manipulate their files from home. The "HR" in "HRCloud" represents "Honest Repair." Honest Repair was a computer repair business located in the northeastern U.S. started by the the author of the original HRCloud and HRCloud2. 
 
 
 Written mostly in PHP, HTML, and Javascript by [Justin Grimes] (https://www.github.com/zelon88), HRCloud2 also incorporates several other open-source projects that were modified specifically for use in the HRCloud2 platform. Those projects include:
