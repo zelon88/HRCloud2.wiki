@@ -18,6 +18,8 @@ Written mostly in PHP, HTML, and Javascript by zelon88, HRCloud2 also incorporat
 
 [Unoconv by dagwieers] (https://github.com/dagwieers/unoconv)
 
+[getid3] (https://getid3.org)
+
 
 HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the "[Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)" and agree to all of the licenses to each dependency. For more information about each dependency see the official "[Dependency Requirements] (https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)."
 
