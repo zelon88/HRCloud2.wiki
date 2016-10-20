@@ -25,7 +25,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 8. [Unoconv - by Dagwieers] (https://github.com/dagwieers/unoconv)
 
 
-9. [pdftotext] (part of poppler-utils) (http://linux.die.net/man/1/pdftotext)
+9. [pdftotext (part of poppler-utils)] (http://linux.die.net/man/1/pdftotext)
 
 
 10. [RAR] (http://www.rarlab.com/download.htm)
@@ -75,6 +75,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 
 25. [WordPress] (https://wordpress.org/)
 
+
 26. [Tesseract] (https://github.com/tesseract-ocr)
 
 
@@ -88,3 +89,6 @@ The following is a list of the 3rd party projects that were modified to be used 
 
 
 3. [Jquery {included)] (https://jquery.com/)
+
+
+4. [getid3] (http://www.getid3.org/)
