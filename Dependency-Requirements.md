@@ -52,7 +52,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 17. [Python] (https://www.python.org/downloads/)
 
 
------DEPRECATED----- The following is a list of dependencies which may be required by ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed the latest version of HRCloud2 you can safely uninstall these applications.)
+-----DEPRECATED----- The following is a list of dependencies which may be required ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed the latest version of HRCloud2 you can safely uninstall these applications.)
 
 
 1. [OpenCV 2.4] (http://opencv.org/)
