@@ -41,42 +41,45 @@ The following is a list of applications required or in-use by HRCloud2 and their
 
 
 14. [ffmpeg] (https://ffmpeg.org/)
+ 
+
+15. [WordPress] (https://wordpress.org/)
 
 
-15. [OpenCV 2.4] (http://opencv.org/)
+16. [Tesseract] (https://github.com/tesseract-ocr)
 
 
-16. [Python] (https://www.python.org/downloads/)
+17. [Python] (https://www.python.org/downloads/)
 
 
-17. [Python PIP] (https://pip.pypa.io/en/stable/)
+-----DEPRECATED----- The following is a list of dependencies which may be required by ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed the latest version of HRCloud2 you can safely uninstall these applications.)
 
 
-18. [NumPy] (http://www.numpy.org/)
+1. [OpenCV 2.4] (http://opencv.org/)
 
 
-19. [SymPy] (http://www.sympy.org/en/index.html)
+2. [Python PIP] (https://pip.pypa.io/en/stable/)
 
 
-20. [thetaexif] (https://pypi.python.org/pypi/thetaexif)
+3. [NumPy] (http://www.numpy.org/)
 
 
-21. [SetupTools] (https://setuptools.readthedocs.io/en/latest/)
+4. [SymPy] (http://www.sympy.org/en/index.html)
 
 
-22. [Scikit-Learn] (http://scikit-learn.org/stable/)
+5. [thetaexif] (https://pypi.python.org/pypi/thetaexif)
 
 
-23. [ImageIO] (https://imageio.github.io/)
+6. [SetupTools] (https://setuptools.readthedocs.io/en/latest/)
 
 
-24. [Matplotlib] (http://matplotlib.org/)
+7. [Scikit-Learn] (http://scikit-learn.org/stable/)
 
 
-25. [WordPress] (https://wordpress.org/)
+8. [ImageIO] (https://imageio.github.io/)
 
 
-26. [Tesseract] (https://github.com/tesseract-ocr)
+9. [Matplotlib] (http://matplotlib.org/)
 
 
 The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and DO NOT need be installed separately.)
