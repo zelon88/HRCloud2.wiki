@@ -8,7 +8,7 @@ Q: What is HRCloud2 similar to?
 >A: HRCloud2 is most similar to a combination of ownCloud, Plex, Kodi, and AudioStreramer with the added functionality of manipulating images and documents (as well as images into documents). HRCloud2 aims to be comparable to OpenStack. 
 
 Q: What does HRCloud2 do to my computer?
->A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo are now in your possession! Being a server isn't right for every computer, which is why we reccomend secure permissions settings, close monitoring, and frequent backups on a staitionary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
+>A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo is now in your possession! Being a server isn't right for every computer, which is why we reccomend secure permissions settings, close monitoring, and frequent backups on a staitionary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
 
 Q: What kind of computer should I install HRCloud2 onto?
 >A: A computer that doesn't move! HRCloud2 is technically compatible with almost any ARM or x86/x64 computer capable of running (and storing) all of the HRCloud2 dependencies. The dependencies with the greatest requirements are, by far, OpenCV and ClamAV. HRCloud2 can be run on a Raspberry Pi Model B+ or greater, however at least a multi-core platform is highly recommend. Laptops are capable of being good HRCloud2 servers if they stay in a location where their network addresses do not change.
