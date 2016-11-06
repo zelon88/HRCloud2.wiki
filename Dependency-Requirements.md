@@ -43,13 +43,19 @@ The following is a list of applications required or in-use by HRCloud2 and their
 14. [ffmpeg] (https://ffmpeg.org/)
  
 
-15. [WordPress] (https://wordpress.org/)
+15. [Tesseract] (https://github.com/tesseract-ocr)
 
 
-16. [Tesseract] (https://github.com/tesseract-ocr)
+16. [Python] (https://www.python.org/downloads/)
 
 
-17. [Python] (https://www.python.org/downloads/)
+The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and DO NOT need be installed separately.)
+
+
+1. "[Display Styled Directory-Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)"
+
+
+
 
 
 -----DEPRECATED----- The following is a list of dependencies which may be required ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed the latest version of HRCloud2 you can safely uninstall these applications.)
@@ -82,13 +88,8 @@ The following is a list of applications required or in-use by HRCloud2 and their
 9. [Matplotlib] (http://matplotlib.org/)
 
 
-The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and DO NOT need be installed separately.)
 
-
-1. "[Display Styled Directory-Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)"
-
-
-2. "[Kickass Document Scanner by Adrian Rosebrock] (http://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)"
+2. [WordPress] (https://wordpress.org/)
 
 
 3. [Jquery {included)] (https://jquery.com/)
