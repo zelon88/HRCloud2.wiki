@@ -21,7 +21,7 @@ Q: What kind of security features does HRCloud2 have?
 * Uses WordPress (Built-in) for user account creation. Make an awesome homepage!
 * All authentication is internally controlled. Even through the API.
 * Enforces document-root protection. Roots pleasantly redirect users to the GUI that matches their device/screensize (Only one GUI, more in-dev).
-Copies index.html to new folders on creation and tactically replaces others during operation.
+* Copies index.html to new folders on creation and strategically replaces others during operation.
 * Enforces same-origin POST requests on sensitive admin-only pages.
 * Admins create unique salts for internal hashing of sensitive POST requests.
 * User storage directories are hashed with admin created salts.
