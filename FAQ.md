@@ -5,10 +5,28 @@ Q: What is HRCloud2?
 >A: HRCloud2 is an open-source, end-user based home Cloud storage/networking stack that turns regular PC's running regular software into completely independent Cloud Drives. HRCloud2 puts the same features usually reserved for premium or paid Cloud services into the hands of anyone. HRCloud2 is geared towards enthusiasts of linux, home servers, home automation, privacy, and technology. 
 
 Q: What is HRCloud2 similar to?
->A: HRCloud2 is most similar to a combination of ownCloud, Plex, Kodi, and AudioStreramer with the added functionality of manipulating images and documents (as well as images into documents). HRCloud2 aims to be comparable to OpenStack. 
+>A: HRCloud2 is most similar to a combination of ownCloud, Plex, and AudioStreramer with the added functionality of manipulating images and documents (as well as images _into_ documents). HRCloud2 aims to be comparable to OpenStack. 
 
 Q: What does HRCloud2 do to my computer?
 >A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo is now in your possession! Being a server isn't right for every computer, which is why we reccomend secure permissions settings, close monitoring, and frequent backups on a staitionary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
+
+Q: What kind of security features does HRCloud2 have?
+>A: Lots! Security and privacy are built into everything about HRCloud2. 
+* Only needs ONE database result. One column, one row. No writing.
+* Doesn't need any personal information. Doesn't even ask.
+* Does not store user Cloud, cache, meta, or file information in the database.
+* Compatible with ClamAV! Automatically keeps virus definitions up-to-date when enabled. 
+* Users can Virus Scan their Cloud at will or admins can choose regular scans for their users.
+* Sanitizes all POST inputs.
+* Uses WordPress (Built-in) for user account creation. Make an awesome homepage!
+* All authentication is internally controlled. Even through the API.
+* Enforces document-root protection. Roots pleasantly redirect users to the GUI that matches their device/screensize (Only one GUI, more in-dev).
+Copies index.html to new folders on creation and tactically replaces others during operation.
+* Enforces same-origin POST requests on sensitive admin-only pages.
+* Admins create unique salts for internal hashing of sensitive POST requests.
+* User storage directories are hashed with admin created salts.
+* User Drive files ARE NOT hosted all the time. 
+* Completely invisible to WordPress. Does not show up as a plugin. Does not create meta fields.
 
 Q: What kind of computer should I install HRCloud2 onto?
 >A: A computer that doesn't move! HRCloud2 is technically compatible with almost any ARM or x86/x64 computer capable of running (and storing) all of the HRCloud2 dependencies. The dependencies with the greatest requirements are, by far, OpenCV and ClamAV. HRCloud2 can be run on a Raspberry Pi Model B+ or greater, however at least a multi-core platform is highly recommend. Laptops are capable of being good HRCloud2 servers if they stay in a location where their network addresses do not change.
