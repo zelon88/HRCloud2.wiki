@@ -4,20 +4,11 @@ The "HR" in "HRCloud" represents "Honest Repair." Honest Repair was a computer r
 
 Written mostly in PHP, HTML, and Javascript by zelon88, HRCloud2 also incorporates several other open-source projects that were modified specifically for use in the HRCloud2 platform. Those projects include:
 
-
 [HRAI, HRConvert2, and HRCloud2 by Justin Grimes] (http://www.github.com/zelon88)
-
 
 ["Display Styled Directory Contents" by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)
 
-
-["Kickass Document Scanner" by Adrian Rosebrock] (http://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
-
-
-[Unoconv by dagwieers] (https://github.com/dagwieers/unoconv)
-
 [getid3] (https://getid3.org)
-
 
 HRCloud2 has a high number of dependencies for proper functionality. It is required that you closely follow the "[Installation Instructions] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)" and agree to all of the licenses to each dependency. For more information about each dependency see the official "[Dependency Requirements] (https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)."
 
