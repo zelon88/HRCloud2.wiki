@@ -22,7 +22,7 @@ Q: What kind of security features does HRCloud2 have?
 * All authentication is internally controlled. Even through the API.
 * Enforces document-root protection. Roots pleasantly redirect users to the GUI that matches their device/screensize (Only one GUI, more in-dev).
 * Copies index.html to new folders on creation and strategically replaces others during operation.
-* Enforces same-origin POST requests on sensitive admin-only pages.
+* Enforces same-origin POST requests on sensitive admin-only pages and API requests.
 * Admins create unique salts for internal hashing of sensitive POST requests.
 * User storage directories are hashed with admin created salts.
 * User Drive files ARE NOT hosted all the time. 
