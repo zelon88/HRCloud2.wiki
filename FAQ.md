@@ -19,6 +19,7 @@ Q: What kind of security features does HRCloud2 have?
 * Users can Virus Scan their Cloud at will or admins can choose regular scans for their users.
 * Sanitizes all POST inputs.
 * Uses WordPress (Built-in) for user account creation. Make an awesome homepage!
+* Completely invisible to WordPress. Does not show up as a plugin. Does not create meta fields.
 * All authentication is internally controlled. Even through the API.
 * Enforces document-root protection. Roots pleasantly redirect users to the GUI that matches their device/screensize (Only one GUI, more in-dev).
 * Copies index.html to new folders on creation and strategically replaces others during operation.
@@ -26,7 +27,6 @@ Q: What kind of security features does HRCloud2 have?
 * Admins create unique salts for internal hashing of sensitive POST requests.
 * User storage directories are hashed with admin created salts.
 * User Drive files ARE NOT hosted all the time. Temporary hosted files are cleaned regularly.
-* Completely invisible to WordPress. Does not show up as a plugin. Does not create meta fields.
 
 Q: What kind of computer should I install HRCloud2 onto?
 >A: A computer that doesn't move! HRCloud2 is technically compatible with almost any ARM or x86/x64 computer capable of running (and storing) all of the HRCloud2 dependencies. The dependencies with the greatest requirements are, by far, OpenCV and ClamAV. HRCloud2 can be run on a Raspberry Pi Model B+ or greater, however at least a multi-core platform is highly recommend. Laptops are capable of being good HRCloud2 servers if they stay in a location where their network addresses do not change.
