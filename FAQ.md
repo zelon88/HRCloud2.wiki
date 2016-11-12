@@ -25,7 +25,7 @@ Q: What kind of security features does HRCloud2 have?
 * Enforces same-origin POST requests on sensitive admin-only pages and API requests.
 * Admins create unique salts for internal hashing of sensitive POST requests.
 * User storage directories are hashed with admin created salts.
-* User Drive files ARE NOT hosted all the time. 
+* User Drive files ARE NOT hosted all the time. Temporary hosted files are cleaned regularly.
 * Completely invisible to WordPress. Does not show up as a plugin. Does not create meta fields.
 
 Q: What kind of computer should I install HRCloud2 onto?
