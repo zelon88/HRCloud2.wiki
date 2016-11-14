@@ -40,6 +40,7 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 4. If you choose to distribute your file to others, it MUST be distributed in a .zip file containing ONLY ONE FOLDER named WITH ONLY the name of the included App. (HRCloud2 will NOT launch an App with a mis-matched Directory/Naming structure)
 
 
-5. Any App documentation or Readme files MUST be included INSIDE the app folder, NOT ALONGSIDE IT in the distribution archive. This ensures the Apps directory stays clean (as extra files add time to HRCloud2's scans)
+5. Any App documentation or Readme files MUST be included INSIDE the app folder, NOT ALONGSIDE IT in the distribution archive. This ensures the Apps directory stays clean. (as extra files add time to HRCloud2's scans)
 
-6. If one or more of the following conditions are not met, HRCloud2 will not detect your App.
+
+6. If one or more of these conditions are not met, HRCloud2 will not detect your App.
