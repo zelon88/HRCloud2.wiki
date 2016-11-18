@@ -34,13 +34,13 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 > //*/
 
 
-3. Your App MUST be open-source, with publically available source code, a link to the official HRCloud2 Github repo, and a license that satisfied GPLv3. (if you want to distribute it or make monetize it in any way)
+3. Your App MUST be open-source, with publicly available source code, a link to the official HRCloud2 Github repo, and a license that satisfies GPLv3. (if you want to distribute it or monetize it in any way)
 
 
-4. If you choose to distribute your file to others, it MUST be distributed in a .zip file containing ONLY ONE FOLDER named WITH ONLY the name of the included App. (HRCloud2 will NOT launch an App with a mis-matched Directory/Naming structure)
+4. If you choose to distribute your file to others, it MUST be distributed in an archive file containing ONLY ONE FOLDER named WITH ONLY the name of the included App. (HRCloud2 will NOT launch an App with a mis-matched Directory/Naming structure)
 
 
 5. Any App documentation or Readme files MUST be included INSIDE the app folder, NOT ALONGSIDE IT in the distribution archive. This ensures the Apps directory stays clean. (as extra files add time to HRCloud2's scans)
 
 
-6. If one or more of these conditions are not met, HRCloud2 will not detect your App.
+6. If one or more of these conditions are not met, HRCloud2 will not detect or properly install your App.
