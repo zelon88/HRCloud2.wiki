@@ -22,8 +22,7 @@ HRCloud2 Apps are simple wep applications located in \"Applications\". HRCloud2 
 ## How Core Files Work
 HRCloud2 was written to incluide the bulk of it's operational logic built into role-specific "core" files. These Core files allow decentralized, modular, and consistent operation of HRCloud2 code and functions without excess bloat. Core files can be included or required within HRCloud2 Apps to gain certain desired functionality, although HRCloud2 automatically pre-loads some of it's cores during normal operation. Deciding whether to use an intstance of a core that is already running, or starting a fresh one can be decided by the App developer. All HRCloud2 cores have the built-in ability to perform WordPress functions, although HRCloud2 itself only uses one (1) WordPress function itself (wp_get_current_user).
 
-
-The following is a technical description of each HRCloud2 Core file.
+## Core Files
 
 ### Sanitize Core (sanitizeCore.php)
 The Sanitize Core sanitizes user POST and GET inputs. If you are a developer, put your sanitiziaton code here and it will automatically be inluded anywhere your POST or GET input could be parsed.
@@ -32,7 +31,7 @@ The Sanitize Core sanitizes user POST and GET inputs. If you are a developer, pu
 The Security Core secures your server and HRCloud2 by maintaining permission levels, verifying that ClamAV is enabled and up-to-date, and generates and verifies the "SaltHash" and "YUMMUSaltHash", respectively. If you require special authentication or the latest virus definitions for your HRCloud2 App, "include" or "require" this file somewhere in your code.
 
 ### Common Core (commonCore.php)
-The Common Core performs all of the standard user authentication, directory definitions, verification, logging, variable functions for HRCloud2. If your App needs the official time, access to the Logs, user verification, access to a user directory, or simply some WordPress functions you can "include" or "require" this file in your code.
+The Common Core performs all of the standard user authentication, directory definitions, verification, logging, and variable functions for HRCloud2. If your App needs the official time, access to the Logs, user verification, access to a user directory, or just some WordPress functions you can "include" or "require" this file in your code.
 
 ### Cloud Core (cloudCore.php)
 The Cloud Core contains all of the functions required to perform conversion, OCR, archiving/dearchiving, folder creation, deletion, moving, renaming, copying, cleaning, uploading, downloading, and various other Cloud Storage and data related functions. 
