@@ -1,10 +1,9 @@
+## Background
+The "HR" in "HRCloud" represents "Honest Repair." Honest Repair was a computer repair business located in the northeastern U.S. started by [zelon88](https://github.com/zelon88). Before the HRCloud2 project began, zelon88 ran a small local Cloud Storage platform for his computer repair clients,. dubbed HRCloud. With over 400 users, HRCloud2 was forced to close due to career moves and operating costs. HRCloud2 is a modular and standalone, open-source re-interpretation of the original platform that anyone can download and install themselves. This method of making Cloud Storage available to the masses embodies the spirit and passion of the original HRCloud while empowering users with an open-source, self-hosted model.
+
 ## About HRCloud2
 
 HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 PC the ability to securely host, handle, and manipulate their files from home. 
-
-
-The "HR" in "HRCloud" represents "Honest Repair." Honest Repair was a computer repair business located in the northeastern U.S. started by the the author of the original HRCloud and HRCloud2. 
-
 
 Written mostly in PHP, HTML, and Javascript by zelon88, HRCloud2 also incorporates several other open-source projects that were modified specifically for use in the HRCloud2 platform. Those projects include:
 
