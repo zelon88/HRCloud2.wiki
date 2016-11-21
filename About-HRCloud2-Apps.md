@@ -1,12 +1,12 @@
 ## About AppLauncher
-AppLauncher was designed for [HRCloud2] (https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2) to provide the application with a safe and predictable opening for modular code, applications, and features. HRCloud2 Apps are unique because they are extremely simple and easy for anybody of any coding experience to learn. Any web language is supported, and as an added bonus your PHP installation will acquire [WordPress functions] (https://codex.wordpress.org/Function_Reference) to call in your projects. Create your WordPress website with HRCloud2 pulling the strings, or create apps to sync your blogs with your personal Cloud. Create end-user apps and install them with just a few clicks (in-process). 
+AppLauncher was designed for [HRCloud2] (https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2) to provide the application with a safe and predictable opening for modular code, applications, and features. HRCloud2 Apps are unique because they are extremely simple and easy for anybody of any coding experience to make. Any web language is supported, and as an added bonus you PHP developers have access to [WordPress functions] (https://codex.wordpress.org/Function_Reference) to call in their projects. Create a WordPress website with HRCloud2 pulling the strings, or don't and run HRCloud2 as a standalone Cloud platform. Create end-user apps and install them with just a few clicks. 
 
 ## HRCloud2 Apps
 Apps, just like on any platform, are the bread-and-butter of what you do on a specific device. With HRCloud2 Apps for your server, you can serve content to your users with simply crafted PHP, JScript, and HTML. HRCloud2 can install, uninstall, display, and manage your Apps, as well as scan them for viruses to keep your server safe.
 
 
 ## What makes an App... An app?
-Apps can be any language, but there are some special requirements that HRCloud2 scans for when looking for installed Apps. These requirements are both to procect you, your server, your users, and the trust between end-users and developers. 
+Apps can be any language, but there are some special requirements that HRCloud2 scans for when looking for installed Apps. These requirements are in place to protect you, your server, your users, and the trust between end-users and developers. 
 
 
 ## The App Format
@@ -37,7 +37,7 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 > //*/
 
 
-3. Your App MUST be open-source, with publicly available source code, a link to the official HRCloud2 Github repo, and a license that satisfies GPLv3. (if you want to distribute it or monetize it in any way)
+3. Your App MUST be open-source, with publicly available source code, a link to the official HRCloud2 Github repo, and a license that satisfies GPLv3. (if you want to distribute it or monetize it in any way).
 
 
 4. If you choose to distribute your file to others, it MUST be distributed in an archive file containing ONLY ONE FOLDER named WITH ONLY the name of the included App. (HRCloud2 will NOT launch an App with a mis-matched Directory/Naming structure)
