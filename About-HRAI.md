@@ -1,1 +1,0 @@
-HRAI was designed initially to test the feasibility of a load-balancing personal assistant that would run plain speech commands for the user, and also as a "guilty pleasure" testing ground for new tricks and general-purpose AI experiments. It was initially started in 2015, ported to HRCloud2 in 2016 and overhauled several times since.
