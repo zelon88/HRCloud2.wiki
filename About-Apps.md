@@ -1,3 +1,6 @@
+## About AppLauncher
+AppLauncher was designed for [HRCloud2] (https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2) to provide the application with a safe and predictable opening for modular code, applications, and features. HRCloud2 Apps are unique because they are extremely simple and easy for anybody of any coding experience to learn. Any web language is supported, and as an added bonus your PHP installation will acquire [WordPress functions] (https://codex.wordpress.org/Function_Reference) to call in your projects. Create your WordPress website with HRCloud2 pulling the strings, or create apps to sync your blogs with your personal Cloud. Create end-user apps and install them with just a few clicks (in-process). 
+
 ## HRCloud2 Apps
 Apps, just like on any platform, are the bread-and-butter of what you do on a specific device. With HRCloud2 Apps for your server, you can serve content to your users with simply crafted PHP, JScript, and HTML. HRCloud2 can install, uninstall, display, and manage your Apps, as well as scan them for viruses to keep your server safe.
 
