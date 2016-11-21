@@ -1,3 +1,5 @@
+## About HRCloud2
+
 HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 PC the ability to securely host, handle, and manipulate their files from home. 
 
 
@@ -20,4 +22,7 @@ HRCloud2 has a high number of dependencies for proper functionality. It is requi
 
 
 For a more detailed breakdown at how HRCloud2 works, see "[How HRCloud2 works - Technical Description & Breakdown] (https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)."
+
+## About HRAI
+HRAI was designed initially to test the feasibility of a load-balancing personal assistant that would run plain speech commands for the user, and also as a "guilty pleasure" testing ground for new tricks and general-purpose AI experiments. It was initially started in 2015, ported to HRCloud2 in 2016 and overhauled several times since.
 
