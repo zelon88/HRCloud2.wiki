@@ -1,3 +1,6 @@
+## Required Packages
+
+
 The following is a list of applications required or in-use by HRCloud2 and their corresponding websites.
 
 
@@ -42,6 +45,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 
 14. [ffmpeg] (https://ffmpeg.org/)
 
+
 15. [id3] (http://id3.org/)
  
 
@@ -49,6 +53,12 @@ The following is a list of applications required or in-use by HRCloud2 and their
 
 
 17. [Python] (https://www.python.org/downloads/)
+
+
+***
+
+
+## Included Packages
 
 
 The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and __**DO NOT**__ need be installed separately.)
