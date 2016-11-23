@@ -1,7 +1,14 @@
+The following is a list of applications required or in-use by HRCloud2 and their corresponding websites.
+
+
+***
+
+
 ## Required Packages
 
 
-The following is a list of applications required or in-use by HRCloud2 and their corresponding websites.
+The following is a list of the 3rd party projects that are required by HRCloud2.
+
 
 
 1. [Ubuntu] (http://www.ubuntu.com/download)
