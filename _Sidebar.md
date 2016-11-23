@@ -20,3 +20,4 @@
 * [Open an Issue](https://github.com/zelon88/HRCloud2/issues/new)
 * [View Current Issues](https://github.com/zelon88/HRCloud2/issues)
 * [View Closed Issues](https://github.com/zelon88/HRCloud2/issues?q=is%3Aissue+is%3Aclosed)
+* [View Deprecated Dependencies](https://github.com/zelon88/HRCloud2/wiki/Deprecated-Dependencies)
