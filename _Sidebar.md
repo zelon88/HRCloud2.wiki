@@ -16,16 +16,6 @@
 
 ***
 
-**User Guide**
-* _Coming Soon_
-
-***
-
-**Contributing**
-* _Coming Soon_
-
-***
-
 **Troubleshooting**
 * [Open an Issue](https://github.com/zelon88/HRCloud2/issues/new)
 * [View Current Issues](https://github.com/zelon88/HRCloud2/issues)
