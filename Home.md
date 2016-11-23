@@ -15,3 +15,5 @@ Beginners should read the following documents nefore installing or configuring H
 
 3. [How it works - Technical Description & Breakdown] (https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
 
+4. [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
+
