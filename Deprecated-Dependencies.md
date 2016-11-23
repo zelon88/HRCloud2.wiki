@@ -1,6 +1,3 @@
-**Deprecated Dependencies**
-
-
 The following is a list of dependencies which may be required ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed the latest version of HRCloud2 you can safely uninstall these applications.)
 
 
