@@ -4,7 +4,7 @@
 Here you should be able to find some information about the HRCloud2 Personal Cloud Platform. 
 
 
-Beginners should read the following documents nefore installing or configuring HRCloud2.
+Beginners should read the following documents before installing or configuring HRCloud2.
 
 
 1. [Dependency Requirements] (https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)
