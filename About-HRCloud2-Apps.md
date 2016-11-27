@@ -46,4 +46,6 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 5. Any App documentation or Readme files MUST be included INSIDE the app folder, NOT ALONGSIDE IT in the distribution archive. This ensures the Apps directory stays clean. (as extra files add time to HRCloud2's scans)
 
 
-6. If one or more of these conditions are not met, HRCloud2 will not detect or properly install your App.
+6. An App can contain as many files as it wants, but it CAN NOT contain an "index.html" file. Any index.html files in your App will be discarded and replaced by HRCloud2 for security. Your "App/App.php" file is effectively an App's index file. Developers can build their own libraries and include or require them into their Apps. 
+
+7. If one or more of these conditions are not met, HRCloud2 may not detect or properly install your App.
