@@ -48,4 +48,8 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 
 6. An App can contain as many files as it wants, but it CAN NOT contain an "index.html" file. Any index.html files in your App will be discarded and replaced by HRCloud2 for security. Your "App/App.php" file is effectively an App's index file. Developers can build their own libraries and include or require them into their Apps. 
 
-7. If one or more of these conditions are not met, HRCloud2 may not detect or properly install your App.
+
+7. An App can have an Icon file that is any size .png file, however it will be re-sized to 48px X 48px when displayed in the AppLauncher. App Icons must be located in the root App directory and have the EXACT SAME name as the "App.php" file and the App directory. If no App Icon is included with an App, a default App Icon is used instead.
+
+
+8. If one or more of these conditions are not met, HRCloud2 may not detect or properly install your App.
