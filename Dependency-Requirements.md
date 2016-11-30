@@ -71,16 +71,16 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and __**DO NOT**__ need be installed separately.)
 
 
-1. "[Display Styled Directory-Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/)"
+1. "[Display Styled Directory-Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/ {included))"
 
 
-2. [WordPress] (https://wordpress.org/)
+2. [WordPress {included)] (https://wordpress.org/)
 
 
 3. [Jquery {included)] (https://jquery.com/)
 
 
-4. [getid3] (http://www.getid3.org/)
+4. [getid3 {included)] (http://www.getid3.org/)
 
 
 
