@@ -74,7 +74,7 @@ The following is a list of the 3rd party projects that were modified to be used 
 1. "[Display Styled Directory-Contents by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/ {included))"
 
 
-2. [WordPress {included)] (https://wordpress.org/)
+2. [WordPress {installed from included package if necessary)] (https://wordpress.org/)
 
 
 3. [Jquery {included)] (https://jquery.com/)
