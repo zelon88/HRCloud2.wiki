@@ -8,7 +8,10 @@ Q: What is HRCloud2 similar to?
 >A: HRCloud2 is most similar to a combination of ownCloud, Seafile, and AudioStreramer with the added functionality of manipulating images and documents (as well as images _into_ documents). HRCloud2 aims to be comparable to OpenStack. 
 
 Q: What does HRCloud2 do to my computer?
->A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo is now in your possession! Being a server isn't right for every computer, which is why we reccomend secure permissions settings, close monitoring, and frequent backups on a staitionary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
+>A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo is now in your possession! Being a server isn't right for every computer, which is why we recommend secure permissions settings, close monitoring, and frequent backups on a stationary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
+
+Q: Is it difficult to maintain an HRCloud2 server? 
+>A: When configured properly, HRCloud2 is about as difficult as leaving a reliable computer powered on when it needs to be. HRCloud2 can keep itself up-to-date at with just a few clicks, and maintains it's own storage directories, cache files, clean-up duties, and server configuration and permission levels.
 
 Q: What kind of security features does HRCloud2 have?
 >A: Lots! Security and privacy are built into everything about HRCloud2. 
@@ -40,6 +43,17 @@ Q: Does HRCloud2 use or connect to any 3rd party servers?
 
 Q: Can my friends store their data on my HRCloud2 server?
 >A: Yes! You can create an account for your friends using the WordPress admin interface and when they log into your server and visit your HRCLoud2 server address they will be greeted with a fresh, clean Cloud Drive just for them! HRCloud2 will create all the directories it needs to keep your friends data safe, secure, and separate from everyone elses. When they visit their Logs and Settings pages they will be able to tweak preferences and see logs specific to their account only.
+
+Q: Got any ideas for implementation?
+> A: The possibilities are endless!
+* Virtual machine on USB with URL set to localhost.
+* Virtual machine(s) on server(s) behind reverse proxy for multi-domain compatibiliy.
+* Semi-Cold server configuration with Cloud directories set on encrypted removable device.
+* RAID arrays.
+* Maker-Board DIY mini-server.
+* Give your web application users storage and functionality with the API!
+* WordPress Multi-site support (native), Setup a central (or separate) DB and storage servers and use 1x, 10x, or 1,000x HRCloud2 servers as your front-end. 
+* CDN, load balancer, and multi-server compatible.
 
 Q: Anything else?
 >A: This application (HRCloud2) should be considered a work-in-process made by enthusiasts, and in no way represents a product fit for marketability, even for a specific purpose. HRCloud2 comes with no warranty, expressed or implied, and zelon88 nor any other contributors can be held liable for the consequences of using any of the software in this repository to the extent outlined in this repositories official LICENSE file, which is GPLv3 at the time of this writing (9-12-16).
