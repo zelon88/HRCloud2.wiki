@@ -52,8 +52,8 @@ Q: Got any ideas for implementation?
 * RAID arrays.
 * Maker-Board DIY mini-server.
 * Give your web application users storage and functionality with the API!
-* WordPress Multi-site support (native), Setup a central (or separate) DB and storage servers and use 1x, 10x, or 1,000x HRCloud2 servers as your front-end. 
-* CDN, load balancer, and multi-server compatible.
+* WordPress Multi-site support (native).
+* CDN, load balancer, and multi-server compatible. Upload to a server in Maine and download it from a server in Florida using a common DB and / or storage server.
 
 Q: Anything else?
 >A: This application (HRCloud2) should be considered a work-in-process made by enthusiasts, and in no way represents a product fit for marketability, even for a specific purpose. HRCloud2 comes with no warranty, expressed or implied, and zelon88 nor any other contributors can be held liable for the consequences of using any of the software in this repository to the extent outlined in this repositories official LICENSE file, which is GPLv3 at the time of this writing (9-12-16).
