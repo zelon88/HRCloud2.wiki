@@ -33,6 +33,9 @@ The Security Core secures your server and HRCloud2 by maintaining permission lev
 ### Common Core (commonCore.php)
 The Common Core performs all of the standard user authentication, directory definitions, verification, logging, and variable functions for HRCloud2. If your App needs the official time, access to the Logs, user verification, access to a user directory, or just some WordPress functions you can "include" or "require" this file in your code.
 
+### Compatibility Core (compatibilityCore.php)
+The Compatibility Core contains all of the functions required to perform system updates (both Automatic and Manual), cache cleaning and creation, and compatibility related file modifications, backups, and removal, and deprecated file maintanence. The Compatibility Core keeps your HRCloud2 server performing it\'s best, and gives administrators the ability to maintain the server.
+
 ### Cloud Core (cloudCore.php)
 The Cloud Core contains all of the functions required to perform conversion, OCR, archiving/dearchiving, folder creation, deletion, moving, renaming, copying, cleaning, uploading, downloading, and various other Cloud Storage and data related functions. 
 
