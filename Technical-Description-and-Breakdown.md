@@ -1,5 +1,5 @@
 ## Technical Description & Requirements
-HRCloud2 runs in a web server environment. Therefore HRCloud2 requires, at minimum, a LAMP stack with Linux (Ubuntu derivative preferable), Apache2, MySql, PHP7, and WordPress. HRCloud2 also requires STRICT user group, ownership, and permissions over it's controlled directories. It is highly recommended that you read and closely adhere to the \"Installation Instructions (https//github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt).\"
+HRCloud2 runs in a web server environment. Therefore HRCloud2 requires, at minimum, a LAMP stack with Linux (Ubuntu derivative preferable), Apache2, MySql, PHP7, and WordPress. HRCloud2 also requires STRICT user group, ownership, and permissions over it's controlled directories. It is highly recommended that you read and closely adhere to the [Installation Instructions](https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt).
 
 
 ## How HRCloud2 Works
