@@ -5,7 +5,7 @@ HRCloud2 runs in a web server environment. Therefore HRCloud2 requires, at minim
 ## How HRCloud2 Works
 HRCloud2 takes in multiple user uploaded files at a time and places them in whatever directory is specified in the \"config.php\" file. The CloudLoc could be any local/network drive or device-storage attached to the server so long as the server\'s \"www-data\" usergroup has read and write access to the CloudLoc. This means that it is possible for HRCloud2 to situate your user storage directories on specified RAID arrays, external storage, removable storage, or whatever else suits the needs of the end-user. 
 
-HRCloud2 stores all operational history in \"/var/www/html/HRProprietary/HRCloud2/DATA/UserID/.AppLogs\" by default.
+HRCloud2 stores all operational history in \"/var/www/html/HRProprietary/HRCloud2/DATA/UserID/.AppData\" by default.
 
 If VirusScanning is enabled, HRCloud2 will scan broad or specific folders depending on each scenario and return information or error messages that are appropriate to the type of security fault being identified. If VirusScanning is disabled HRCloud2 will pass all files and all requests without updating ClamAV or scanning any files or directories. VirusScanning has a major impact on server performance and latency. Each server environment should be manually evaluated to determine if VirusScanning is appropriate or neccesary. 
 
