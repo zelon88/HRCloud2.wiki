@@ -15,13 +15,13 @@ Q: Is it difficult to maintain an HRCloud2 server?
 
 Q: What kind of security features does HRCloud2 have?
 >A: Lots! Security and privacy are built into everything about HRCloud2. 
-* Only needs ONE database result. One column, one row. No writing. (HRAI uses three)
-* Does not create database connections.
+* Only needs ONE database result. One column, one row. No writing. (Latest HRAI uses one)
+* Does not create its own database connections.
 * Doesn't need any personal information. Doesn't even ask.
 * Does not store user Cloud, cache, meta, or file information in the database.
 * Compatible with ClamAV! Automatically keeps virus definitions up-to-date when enabled. 
-* Users can Virus Scan their Cloud at will or admins can choose regular scans for their users.
-* Sanitizes all POST inputs.
+* Admins can Virus Scan their Cloud at will choose automated scans for their users.
+* Sanitizes all POST and GET inputs.
 * Uses WordPress (Built-in) for user account creation. Make an awesome homepage!
 * Completely invisible to WordPress. Does not show up as a plugin. Does not create meta fields.
 * All authentication is internally controlled. Even through the API.
