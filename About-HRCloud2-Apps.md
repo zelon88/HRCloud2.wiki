@@ -32,6 +32,8 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 > 
 > App Integration: 0 or 1
 > 
+> App Permission: 0 (Admin), 1 (non-Admin)
+> 
 > HRCLOUD2-PLUGIN-END
 > 
 > //*/
@@ -53,3 +55,6 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 
 
 8. If one or more of these conditions are not met, HRCloud2 may not detect or properly install your App.
+
+
+9. The HRCloud2 AppLauncher window is 810px wide. The HRCloud2 AppLauncher launches apps in their own scrollable 650px wide custom browser windows. You should try to optimize your any Apps you develop for these resolutions. The chance always exists that a user could choose to launch the app in a full-screen window themselves. Try to develop flexible, responsive, and simple HRCloud2 Apps.
