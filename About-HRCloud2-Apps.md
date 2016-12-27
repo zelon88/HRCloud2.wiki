@@ -2,6 +2,12 @@
 Apps, just like on any platform, are the bread-and-butter of what you do on a specific device. With HRCloud2 Apps for your server, you can serve content to your users with simply crafted PHP, JScript, and HTML. HRCloud2 can install, uninstall, display, and manage your Apps, as well as scan them for viruses to keep your server safe.
 
 
+HRCloud2 allows admins to add and remove Apps from simple archive packages through the AppLauncher page with just a few clicks. Almost any archive format is supported so long as the contents meet the criteria for an HRCloud2 App (see below). It also allows controlled exposure of installed Apps to specific users (Admin or non-Admin Apps supported). 
+
+
+As with all other HRCloud2 features and functionality, App developers are not expected to interact with a database. HRCloud2 utilizes as much "noSQL" philosophy as possible. To that end, none of the default apps require database results to function. It is highly reccomended (although not required) that App developers refrain from storing App related data in the WordPress database.
+
+
 ## What makes an App... An app?
 Apps can be any language, but there are some special requirements that HRCloud2 scans for when looking for installed Apps. These requirements are in place to protect you, your server, your users, and the trust between end-users and developers. 
 
