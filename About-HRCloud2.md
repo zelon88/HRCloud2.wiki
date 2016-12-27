@@ -7,6 +7,9 @@ HRCloud2 is a personal Cloud platform / CMS that gives anyone with a spare x86 P
 
 Written mostly in PHP, HTML, and Javascript by zelon88, HRCloud2 also incorporates several other open-source projects that were modified specifically for use in the HRCloud2 platform. Those projects include:
 
+## About AppLauncher
+AppLauncher was designed for [HRCloud2] (https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2) to provide the application with a safe and predictable opening for modular code, applications, and features. HRCloud2 Apps are unique because they are extremely simple and easy for anybody of any coding experience to make. Any web language is supported, and as an added bonus PHP developers have access to [WordPress functions] (https://codex.wordpress.org/Function_Reference) to call in their projects. Create a WordPress website with HRCloud2 pulling the strings, or don't and run HRCloud2 as a standalone Cloud platform. Create end-user apps and install them with just a few clicks. 
+
 
 [HRAI, HRConvert2, and HRCloud2 by Justin Grimes] (http://www.github.com/zelon88)
 
