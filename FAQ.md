@@ -17,7 +17,7 @@ Q: What kind of security features does HRCloud2 have?
 >A: Lots! Security and privacy are built into everything about HRCloud2. 
 * Only needs ONE database result. One column, one row. No writing. (Latest HRAI uses one)
 * Does not create its own database connections.
-* Doesn't need any personal information. Doesn't even ask.
+* Does not need any personal information. Doesn't even ask.
 * Does not store user Cloud, cache, meta, or file information in the database.
 * Compatible with ClamAV! Automatically keeps virus definitions up-to-date when enabled. 
 * Admins can Virus Scan their Cloud at will choose automated scans for their users.
