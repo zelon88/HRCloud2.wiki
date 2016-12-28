@@ -45,7 +45,7 @@ Q: Can my friends store their data on my HRCloud2 server?
 >A: Yes! You can create an account for your friends using the WordPress admin interface and when they log into your server and visit your HRCLoud2 server address they will be greeted with a fresh, clean Cloud Drive just for them! HRCloud2 will create all the directories it needs to keep your friends data safe, secure, and separate from everyone elses. When they visit their Logs and Settings pages they will be able to tweak preferences and see logs specific to their account only.
 
 Q: Got any ideas for implementation?
-> A: The possibilities are endless!
+> A: The possibilities are endless (advanced setup required)!
 * Virtual machine on USB with URL set to localhost.
 * Virtual machine(s) on server(s) behind reverse proxy for multi-domain compatibiliy.
 * Semi-Cold server configuration with Cloud directories set on encrypted removable device.
