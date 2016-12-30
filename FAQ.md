@@ -11,7 +11,7 @@ Q: What does HRCloud2 do to my computer?
 >A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo is now in your possession! Being a server isn't right for every computer, which is why we recommend secure permissions settings, close monitoring, and frequent backups on a stationary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
 
 Q: Is it difficult to maintain an HRCloud2 server? 
->A: When configured properly, HRCloud2 is about as difficult as leaving a reliable computer powered on when it needs to be. HRCloud2 can keep itself up-to-date at with just a few clicks, and maintains it's own storage directories, cache files, clean-up duties, and server configuration and permission levels.
+>A: When configured properly, HRCloud2 is about as difficult as leaving a reliable computer powered on when it needs to be. HRCloud2 can keep itself up-to-date with just a few clicks, and maintains it's own storage directories, cache files, clean-up duties, and server configuration and permission levels.
 
 Q: What kind of security features does HRCloud2 have?
 >A: Lots! Security and privacy are built into everything about HRCloud2. 
@@ -33,7 +33,7 @@ Q: What kind of security features does HRCloud2 have?
 * User Drive files ARE NOT hosted all the time. Temporary hosted files are cleaned regularly.
 
 Q: What kind of computer should I install HRCloud2 onto?
->A: A computer that doesn't move! HRCloud2 is technically compatible with almost any ARM or x86/x64 computer capable of running (and storing) all of the HRCloud2 dependencies. The dependencies with the greatest requirement is, by far, ClamAV. HRCloud2 can be run on a Raspberry Pi Model B+ or greater, however at least a multi-core platform is highly recommend. Laptops are capable of being good HRCloud2 servers if they stay in a location where their network addresses do not change.
+>A: A computer that doesn't move! HRCloud2 is technically compatible with almost any ARM or x86/x64 computer capable of running (and storing) all of the HRCloud2 dependencies. The dependency with the greatest requirement is, by far, ClamAV. HRCloud2 can be run on a Raspberry Pi Model B+ or greater, however at least a multi-core platform is highly recommend. Laptops are capable of being good HRCloud2 servers if they stay in a location where their network addresses do not change.
 
 Q: How does HRCloud2 help me gain access to my data from anywhere?
 >A: When installed and setup to be externally accessible with port forwarding / static NAT / reverse proxying you will be able to visit your domain or IPv4 in any browser to login and view/modify the contents of your Cloud from anywhere. Without some implementation or combination of these features your HRCloud2 installlation may only be accesible over local networks.
