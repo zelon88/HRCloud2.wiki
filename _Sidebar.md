@@ -6,6 +6,7 @@
 * [About HRCloud2](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2)
 * [About HRC2 Apps](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2-Apps)
 * [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
+* [FAQ](https://github.com/zelon88/HRCloud2/wiki/Official-App-Pack)
 
 ***
 
