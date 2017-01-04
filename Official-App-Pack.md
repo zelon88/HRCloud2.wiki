@@ -5,6 +5,6 @@ The following is a list of Apps that are included with HRCloud2. These Apps can 
 * Notes - Create and save notes quickly, then access them from anywhere on any device.
 * Contacts - Save complex contact information and retrieve it in one or two clicks.
 * Calculator - A simple (yet surprisingly powerful and accurate) plain-speech calculator with perfect floating-point precision.
-* Grabber - Download files via user-supplied URL's.
+* Grabber - Download files from user-supplied URL's straight to the server. Great for saving mobile data!
 * ServStat - Create a list of servers that your HRCloud2 server can monitor the status of internal or external servers. 
 * PHP-AV - Highly customized pure PHP anti-virus, anti-malware & anti-vulnerability scanner and definition library. Can be used to target specific user files.
