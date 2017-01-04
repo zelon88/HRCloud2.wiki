@@ -1,4 +1,4 @@
-** Official App Pack
+# Official App Pack
 
 HRCloud2 includes several open-source Apps to get you started on your self-hosted quest. Beyond that it is extremely simple for anyone of any coding experience to jump into their favorite web-friendly language and begin writing Apps as short and sweet or as long and complex as they like.
 
