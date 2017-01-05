@@ -5,7 +5,6 @@
 **About**
 * [About HRCloud2](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2)
 * [About HRC2 Apps](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2-Apps)
-* [Official App Pack](https://github.com/zelon88/HRCloud2/wiki/Official-App-Pack)
 * [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
 
 ***
@@ -13,6 +12,7 @@
 **Getting Started**
 * [Installation Instructions](https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)
 * [Dependency Requirements](https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)
+* [Official App Pack](https://github.com/zelon88/HRCloud2/wiki/Official-App-Pack)
 * [Tech Description & Breakdown](https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
 
 ***
