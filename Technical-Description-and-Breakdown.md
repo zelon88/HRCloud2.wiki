@@ -42,6 +42,9 @@ The Cloud Core contains all of the functions required to perform conversion, OCR
 ### App Core (appCore.php)
 The App Core detects, verifies, manages, installs, and uninstalls HRCloud2 Apps. It is a required component of the AppLauncher and will give you useful information about installed HRCloud2 Apps if you "include" or "require" it into your HRCloud2 App.
 
+### Settings Core (settingsCore.php)
+The Settings Core detects, updates, and manages user configuration data and settings. It also returns settings to default and gives users options to modify settings related to their account. Also gives administrators access to advanced features.
+
 ### Janitor (janitor.php)
 The Janitor cleans files and directories. That's it. If you need to delete directroies and subdirectories, simply set a PHP string as $CleanDir (path to directory being cleaned) and an array as $CleanFiles (use scandir() or opendir() ) and when you "include" or "require" the Janitor, your $CleanFiles and $CleanDir will be recursively deleted. Critical HRCloud2 files will NOT be deleted. If your App makes a huge mess in a directory, aim this at the mess and check that it was cleaned. 
 
