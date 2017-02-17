@@ -15,7 +15,7 @@ Q: Is it difficult to maintain an HRCloud2 server?
 
 Q: What kind of security features does HRCloud2 have?
 >A: Lots! Security and privacy are built into everything about HRCloud2. 
-* Only needs ONE database result. One column, one row. No writing. (Latest HRAI uses one)
+* Only needs ONE database result. One column, one row. No writing. (Latest HRAI uses one row, one col, no writes).
 * Does not create its own database connections.
 * Does not need any personal information. Doesn't even ask.
 * Does not store user Cloud, cache, meta, or file information in the database.
