@@ -5,6 +5,7 @@
 **About**
 * [About HRCloud2](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2)
 * [About HRC2 Apps](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2-Apps)
+* [Development Video Series (Cowboy PHP)](https://www.youtube.com/playlist?list=PLVbKN4o8V_4OSXI0SGGBMxRvXTZJT3YM_)
 * [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
 
 ***
