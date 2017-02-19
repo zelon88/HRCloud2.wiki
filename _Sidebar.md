@@ -11,6 +11,7 @@
 
 **Getting Started**
 * [Installation Instructions](https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)
+* [Usage Instructions](https://www.youtube.com/watch?v=EepI7MS-wOQ)
 * [Dependency Requirements](https://github.com/zelon88/HRCloud2/wiki/Dependency-Requirements)
 * [Official App Pack](https://github.com/zelon88/HRCloud2/wiki/Official-App-Pack)
 * [Tech Description & Breakdown](https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
