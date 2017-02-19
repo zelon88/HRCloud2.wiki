@@ -13,7 +13,9 @@ Beginners should read the following documents before installing or configuring H
 2. [How to install HRCloud2] (https://github.com/zelon88/HRCloud2/blob/master/How_To_Install_HRCloud2.txt)
 
 
-3. [How it works - Technical Description & Breakdown] (https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
+3. [How to use HRCloud2 - Video Tutorial](https://www.youtube.com/watch?v=EepI7MS-wOQ)
 
-4. [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
 
+4. [How it works - Technical Description & Breakdown] (https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
+
+5. [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
