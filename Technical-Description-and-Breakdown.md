@@ -34,7 +34,7 @@ The Security Core secures your server and HRCloud2 by maintaining permission lev
 The Common Core performs all of the standard user authentication, directory definitions, verification, logging, and variable functions for HRCloud2. If your App needs the official time, access to the Logs, user verification, access to a user directory, or just some WordPress functions you can "include" or "require" this file in your code.
 
 ### Compatibility Core (compatibilityCore.php)
-The Compatibility Core contains all of the functions required to perform system updates (both Automatic and Manual), cache cleaning and creation, compatibility related file modifications, backups, and deprecated file maintanence. The Compatibility Core keeps the HRCloud2 server performing it\'s best, and gives administrators the ability to maintain the server.
+The Compatibility Core contains all of the functions required to perform system updates (both Automatic and Manual), cache cleaning and creation, compatibility related file modifications, backups, and deprecated file maintanence. The Compatibility Core keeps the HRCloud2 server performing it's best, and gives administrators the ability to maintain the server.
 
 ### Cloud Core (cloudCore.php)
 The Cloud Core contains all of the functions required to perform conversion, OCR, archiving/dearchiving, folder creation, deletion, moving, renaming, copying, cleaning, uploading, downloading, and various other Cloud Storage and data related functions. 
@@ -45,10 +45,12 @@ The App Core detects, verifies, manages, installs, and uninstalls HRCloud2 Apps.
 ### Settings Core (settingsCore.php)
 The Settings Core detects, updates, and manages user configuration data and settings. It also returns settings to default and gives users options to modify settings related to their account and gives administrators access to advanced features.
 
-### Janitor (janitor.php)
-The Janitor cleans files and directories. That's it. If you need to delete directroies and subdirectories, simply set a PHP string as $CleanDir (path to directory being cleaned) and an array as $CleanFiles (use scandir() or opendir() ) and when you "include" or "require" the Janitor, your $CleanFiles and $CleanDir will be recursively deleted. Critical HRCloud2 files will NOT be deleted. If your App makes a huge mess in a directory, aim this at the mess and check that it was cleaned. 
 
 ## Non-Core Support Files
 
 ### HRCloud2 App Launcher (appLauncher.php)
 The App Launcher isn't a Core, but it does give administrators the ability to manage their Installed Apps. It also gives every user the ability to tweak or Launch their Apps and administrators access to vital App information and settings.
+
+
+### Janitor (janitor.php)
+The Janitor cleans files and directories. That's it. If you need to delete directroies and subdirectories, simply set a PHP string as $CleanDir (path to directory being cleaned) and an array as $CleanFiles (use scandir() or opendir() ) and when you "include" or "require" the Janitor, your $CleanFiles and $CleanDir will be recursively deleted. Critical HRCloud2 files will NOT be deleted. If your App makes a huge mess in a directory, aim this at the mess and check that it was cleaned. 
