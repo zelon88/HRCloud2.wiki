@@ -20,7 +20,7 @@ Q: What kind of security features does HRCloud2 have?
 * Does not need any personal information. Doesn't even ask.
 * Does not store user Cloud, cache, meta, or file information in the database.
 * Compatible with ClamAV! Automatically keeps virus definitions up-to-date when enabled. 
-* Admins can Virus Scan their Cloud at will choose automated scans for their users.
+* Admins can Virus Scan their Cloud at will or choose automated scans for their users.
 * Sanitizes all POST and GET inputs.
 * Uses WordPress (Built-in) for user account creation. Make an awesome homepage!
 * Completely invisible to WordPress. Does not show up as a plugin. Does not create meta fields.
