@@ -14,7 +14,7 @@ HRCloud2 should be able to handle the upload of any filetype. Sensitive filetype
 
 **Audio Formats**
 
-_Supports specific bitrate through the API_
+_Supports specific bitrate through the API._
 
 1. Mp3
 2. Avi
@@ -23,7 +23,7 @@ _Supports specific bitrate through the API_
 
 **Document Formats**
 
-_A "cron" or "daemon" is required for "unoconv -l" to enable document conversions_
+_A "cron" or "daemon" is required for "unoconv -l" to enable document conversions._
 
 1. Doc
 2. Docx
@@ -53,7 +53,7 @@ _A "cron" or "daemon" is required for "unoconv -l" to enable document conversion
 
 **Archive Formats**
 
-_Can create and dearchive any of the following_
+_Can create and dearchive any of the following._
 
 1. Zip
 2. Rar
@@ -62,8 +62,8 @@ _Can create and dearchive any of the following_
 
 **Image Formats** 
 
-_Supports resize & rotate through the GUI and API_
-_Supports disable maintain aspect ratio through API_
+_Supports resize & rotate through the GUI and API._
+_Supports disable maintain aspect ratio through API._
 
 1. Jpg
 2. Jpeg
@@ -74,7 +74,7 @@ _Supports disable maintain aspect ratio through API_
 
 **Disk Image Formats**
 
-_Can create an archive of disk image contents_
+_Can create an archive of disk image contents._
 
 1. Iso
 2. Vhd
