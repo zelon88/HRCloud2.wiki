@@ -10,10 +10,74 @@ HRCloud2 should be able to handle the upload of any filetype. Sensitive filetype
 ***
 
 ### Conversion Support
-* Audio
+**Audio Formats**
+_Supports specific bitrate through the API_
 1. Mp3
 2. Avi
 3. Ogg
 4. Wav
+**Document Formats**
+_A "cron" or "daemon" is required for "unoconv -l" to enable document conversions_
+1. Doc
+2. Docx
+3. Txt
+4. Rtf
+5. Odf
+6. Pdf
+**Spreadsheet Formats**
+1. Xls
+2. Xlsx
+3. Ods
+**Presentation Formats**
+1. Pages
+2. Pptx
+3. Ppt
+4. Xps
+5. Pot
+6. Potx
+7. Ppa
+8. Ppt
+9. Pptx
+10. Odp
+**Archive Formats**
+1. Zip
+2. Rar
+3. Tar
+4. 7z
+**Image Formats** 
+_Supports resize & rotate_
+1. Jpg
+2. Jpeg
+3. Png
+4. Bmp
+5. Pdf
+6. Gif
 
+***
+
+### OCR Support
+**HRCloud2 can convert images and .pdf files into documents full of formatted text.**
+_OCR Operations support the following input formats..._
+1. Jpg
+2. Jpeg
+3. Png
+4. Bmp
+5. Pdf
+6. Gif
+_OCR Operations support the following output formats..._
+1. Doc
+2. Docx
+3. Txt
+4. Rtf
+5. Odf
+6. Pdf
+
+***
+
+### Playlist Support
+**HRCloud2 can create proprietary .Playlist files containing user-selected music in a streamable format alongside the album art and ID3 tags.**
+1. Mp3
+2. Avi
+3. Ogg
+4. Wav
 
