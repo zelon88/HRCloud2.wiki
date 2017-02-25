@@ -1,4 +1,3 @@
-
 The following is a list of file formats that HRCloud2 can handle and manipulate. 
 
 ***
@@ -10,6 +9,8 @@ HRCloud2 should be able to handle the upload of any filetype. Sensitive filetype
 ***
 
 ### Conversion Support
+
+**HRCloud2 can convert files between formats and manipulate the contents of a variety of filetypes.**
 
 **Audio Formats**
 
@@ -52,6 +53,8 @@ _A "cron" or "daemon" is required for "unoconv -l" to enable document conversion
 
 **Archive Formats**
 
+_Can create and dearchive any of the following_
+
 1. Zip
 2. Rar
 3. Tar
@@ -59,7 +62,8 @@ _A "cron" or "daemon" is required for "unoconv -l" to enable document conversion
 
 **Image Formats** 
 
-_Supports resize & rotate_
+_Supports resize & rotate through the GUI and API_
+_Supports disable maintain aspect ratio through API_
 
 1. Jpg
 2. Jpeg
@@ -67,6 +71,13 @@ _Supports resize & rotate_
 4. Bmp
 5. Pdf
 6. Gif
+
+**Disk Image Formats**
+
+_Can create an archive of disk image contents_
+
+1. Iso
+2. Vhd
 
 ***
 
