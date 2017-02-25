@@ -53,7 +53,7 @@ _A "cron" or "daemon" is required for "unoconv -l" to enable document conversion
 
 **Archive Formats**
 
-_Can create and dearchive any of the following._
+_Can create, convert, and dearchive any of the following..._
 
 1. Zip
 2. Rar
@@ -74,7 +74,7 @@ _Supports disable maintain aspect ratio through API._
 
 **Disk Image Formats**
 
-_Can create an archive of disk image contents._
+_Can create an archive containing disk image contents of any of the following..._
 
 1. Iso
 2. Vhd
