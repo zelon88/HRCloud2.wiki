@@ -60,6 +60,16 @@ _Can create, convert, and dearchive any of the following..._
 3. Tar
 4. 7z
 
+***
+
+**Disk Image Formats**
+
+_Can convert any of the following to supported archive formats..._
+
+1. Iso
+2. Vhd
+3. Vhi
+
 **Image Formats** 
 
 _Supports resize & rotate through the GUI and API._
