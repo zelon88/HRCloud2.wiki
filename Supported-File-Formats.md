@@ -16,10 +16,13 @@ HRCloud2 should be able to handle the upload of any filetype. Sensitive filetype
 
 _Supports specific bitrate through the API._
 
-1. Mp3
-2. Avi
-3. Ogg
-4. Wav
+1. Mp2
+2. Mp3
+3. Avi
+4. Aac
+5. Ogg
+6. Wav
+7. Wma
 
 **Document Formats**
 
