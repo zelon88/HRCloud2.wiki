@@ -67,7 +67,7 @@ _Can create, convert, and dearchive any of the following..._
 
 **Disk Image Formats**
 
-_Can convert any of the following to supported archive formats..._
+_Can extract any of the following or convert to supported archive formats..._
 
 1. Iso
 2. Vhd
@@ -84,13 +84,6 @@ _Supports disable maintain aspect ratio through API._
 4. Bmp
 5. Pdf
 6. Gif
-
-**Disk Image Formats**
-
-_Can create an archive containing disk image contents of any of the following..._
-
-1. Iso
-2. Vhd
 
 ***
 
