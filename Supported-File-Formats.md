@@ -63,8 +63,6 @@ _Can create, convert, and dearchive any of the following..._
 3. Tar
 4. 7z
 
-***
-
 **Disk Image Formats**
 
 _Can extract any of the following or convert to supported archive formats..._
