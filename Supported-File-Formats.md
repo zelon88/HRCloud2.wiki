@@ -71,7 +71,7 @@ _Can convert any of the following to supported archive formats..._
 
 1. Iso
 2. Vhd
-3. Vhi
+3. Vdi
 
 **Image Formats** 
 
