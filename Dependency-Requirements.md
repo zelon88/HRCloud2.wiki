@@ -11,55 +11,55 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 
 
 
-1. [Ubuntu] (http://www.ubuntu.com/download)
+1. [Ubuntu](http://www.ubuntu.com/download)
 
 
-2. [Apache2.4] (https://www.apache.org/)
+2. [Apache2.4](https://www.apache.org/)
 
 
-3. [CuRL] (https://curl.haxx.se/)
+3. [CuRL](https://curl.haxx.se/)
 
 
-4. [MySQL] (https://www.mysql.com/) 
+4. [MySQL](https://www.mysql.com/) 
 
 
-5. [PHP7.0] (https://secure.php.net/) 
+5. [PHP7.0](https://secure.php.net/) 
 
 
-6. [ClamAV] (https://www.clamav.net/)
+6. [ClamAV](https://www.clamav.net/)
 
 
-7. [LibreOffice-common] (https://www.libreoffice.org/)
+7. [LibreOffice-common](https://www.libreoffice.org/)
 
 
-8. [Unoconv - by Dagwieers] (https://github.com/dagwieers/unoconv)
+8. [Unoconv - by Dagwieers](https://github.com/dagwieers/unoconv)
 
 
-9. [pdftotext (part of poppler-utils)] (http://linux.die.net/man/1/pdftotext)
+9. [pdftotext (part of poppler-utils)](http://linux.die.net/man/1/pdftotext)
 
 
-10. [RAR] (http://www.rarlab.com/download.htm)
+10. [RAR](http://www.rarlab.com/download.htm)
 
 
 11. [UNRAR] (http://www.rarlab.com/download.htm)
 
 
-12. [7z] (http://www.7-zip.org/)
+12. [7z](http://www.7-zip.org/)
 
 
-13. [ImageMagick] (https://www.imagemagick.org/script/index.php)
+13. [ImageMagick](https://www.imagemagick.org/script/index.php)
 
 
-14. [ffmpeg] (https://ffmpeg.org/)
+14. [ffmpeg](https://ffmpeg.org/)
 
 
-15. [id3] (http://id3.org/)
+15. [id3](http://id3.org/)
  
 
-16. [Tesseract] (https://github.com/tesseract-ocr)
+16. [Tesseract](https://github.com/tesseract-ocr)
 
 
-17. [Python] (https://www.python.org/downloads/)
+17. [Python](https://www.python.org/downloads/)
 
 
 ***
@@ -71,14 +71,14 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 The following is a list of the 3rd party projects that were modified to be used internally by HRCloud2. (NOTE: These are included with HRCloud2 and __**DO NOT**__ need be installed separately.)
 
 
-1. [WordPress (installed from included package if necessary)] (https://wordpress.org/)
+1. [WordPress (installed from included package if necessary)](https://wordpress.org/)
 
-2. "[Display Styled Directory-Contents" by Chris Coyier] (https://css-tricks.com/snippets/php/display-styled-directory-contents/ {included)
+2. "[Display Styled Directory-Contents" by Chris Coyier](https://css-tricks.com/snippets/php/display-styled-directory-contents/ {included)
 
-3. [Jquery (included)] (https://jquery.com/)
+3. [Jquery (included)](https://jquery.com/)
 
 
-4. [getid3 (included)] (http://www.getid3.org/)
+4. [getid3 (included)](http://www.getid3.org/)
 
 
 
