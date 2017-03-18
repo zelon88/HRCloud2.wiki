@@ -41,7 +41,7 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 10. [RAR](http://www.rarlab.com/download.htm)
 
 
-11. [UNRAR] (http://www.rarlab.com/download.htm)
+11. [UNRAR](http://www.rarlab.com/download.htm)
 
 
 12. [7z](http://www.7-zip.org/)
