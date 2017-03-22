@@ -5,7 +5,7 @@ Q: What is HRCloud2?
 >A: HRCloud2 is an open-source, end-user based home Cloud storage/networking stack that turns regular PC's running regular software into completely independent commercial-grade Cloud Drives. HRCloud2 puts the same features usually reserved for premium or paid Cloud services into the hands of anyone. HRCloud2 is geared towards enthusiasts of linux, home servers, home automation, privacy, and technology. 
 
 Q: What is HRCloud2 similar to?
->A: HRCloud2 is most similar to a combination of Google Drive, ownCloud, Seafile, and AudioStreramer with the added functionality of converting and manipulating images and documents (as well as images _into_ documents), monitoring and securing the server, sharing files, launching Apps (for things like Notes & Contacts), and more. HRCloud2 aims to be comparable to OpenStack. 
+>A: HRCloud2 is most similar to a combination of Google Drive, ownCloud, Seafile, and AudioStreamer with the added functionality of converting and manipulating images and documents (as well as images _into_ documents), monitoring and securing the server, sharing files, launching Apps (for things like Notes & Contacts), and more. HRCloud2 aims to be comparable to OpenStack. 
 
 Q: What does HRCloud2 do to my computer?
 >A: HRCloud2 turns your computer into a fully-featured web server! The same service that usually costs $10/mo is now in your possession! Being a server isn't right for every computer, which is why we recommend secure permissions settings, close monitoring, and frequent backups on a stationary server that runs 24/7 (other than for updates) for the highest quality/most reliable Cloud experience. 
