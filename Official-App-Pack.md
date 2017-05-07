@@ -4,6 +4,7 @@ The following is a list of Apps that are included with HRCloud2. These Apps can 
 
 * Notes - Create and save notes quickly, then access them from anywhere on any device.
 * Contacts - Save complex contact information and retrieve it in one or two clicks.
+* Bookmarks - Save your favorite URLs and launch them again in just a couple clicks.
 * Calculator - A simple (yet surprisingly powerful and accurate) plain-speech calculator with perfect floating-point precision.
 * Grabber - Download files from user-supplied URL's straight to the server. Great for saving mobile data!
 * ServStat - Create a list of internal or external servers that your HRCloud2 server can monitor the status of. 
