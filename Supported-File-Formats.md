@@ -85,7 +85,7 @@ _Supports disable maintain aspect ratio through API._
 
 ***
 
-**Image Formats** 
+**3D Model Formats** 
 
 1. 3ds
 2. Obj
