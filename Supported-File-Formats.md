@@ -85,6 +85,21 @@ _Supports disable maintain aspect ratio through API._
 
 ***
 
+**Image Formats** 
+
+1. 3ds
+2. Obj
+3. Collada
+4. Off
+5. Ply
+6. Stl
+7. Ptx
+8. Dxf
+9. U3d
+10. Vrml
+
+***
+
 ### OCR Support
 
 **HRCloud2 can convert images and .pdf files into documents full of formatted text.**
