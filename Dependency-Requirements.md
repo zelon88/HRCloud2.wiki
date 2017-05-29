@@ -61,6 +61,8 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 
 17. [Python](https://www.python.org/downloads/)
 
+18. [Meshlab](http://www.meshlab.net/)
+
 
 ***
 
