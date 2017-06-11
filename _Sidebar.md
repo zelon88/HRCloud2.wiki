@@ -21,6 +21,7 @@
 **Usage**
 * [Video Tutorial](https://www.youtube.com/watch?v=EepI7MS-wOQ)
 * [Supported File Formats](https://github.com/zelon88/HRCloud2/wiki/Supported-File-Formats)
+* [User Guide](https://github.com/zelon88/HRCloud2/wiki/User-Guide)
 
 ***
 
