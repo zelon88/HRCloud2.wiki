@@ -25,7 +25,7 @@ An Admin-Only App is any App where the "_Permissions_" variable within the App i
 
 ### Standard Users
 
-Are allowed to view and launch Apps that are marked for use by everyone by the App developer. Some Apps are for administrators only. Administrator-only Apps will not be displayed, and (_when written correctly_) will not launch for standard users.
+Standard users are allowed to view and launch Apps that are marked for use by everyone by the App developer. Some Apps are for administrators only. Administrator-only Apps will not be displayed, and (_when written correctly_) will not launch for standard users.
 
 
 
