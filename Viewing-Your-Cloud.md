@@ -1,4 +1,4 @@
-[HRCloud2 Wiki](https://github.com/zelon88/HRCloud2/wiki) > [User Guide](https://github.com/zelon88/HRCloud2/wiki/User-Guide) > [Logging-In](https://github.com/zelon88/HRCloud2/wiki/Logging-In) > [Creating User Accounts](https://github.com/zelon88/HRCloud2/wiki/Viewing-Your-Cloud)
+[HRCloud2 Wiki](https://github.com/zelon88/HRCloud2/wiki) > [User Guide](https://github.com/zelon88/HRCloud2/wiki/User-Guide) > [Logging-In](https://github.com/zelon88/HRCloud2/wiki/Logging-In) > [Viewing Your Cloud](https://github.com/zelon88/HRCloud2/wiki/Viewing-Your-Cloud)
 
 ***
 
