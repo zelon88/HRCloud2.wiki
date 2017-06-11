@@ -7,6 +7,6 @@ Quick-Launch Apps give users access to the most common HRCloud2 features from th
 
 The default Quick-Launch Apps are "_Contacts_" and "_Notes_". 
 
-Selecting to "_Launch_" one of these Apps will launch the App in a new window.
+Selecting to "_Launch_" one of these Apps will launch selected the App in a new window.
 
-Selecting an item from the "_Recent_" section will open that specific item in it's respective App.
+Selecting an item from the "_Recent_" section will open that specific item with it's respective App.
