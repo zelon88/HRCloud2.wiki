@@ -4,7 +4,7 @@
 
 * ## Home
   1. [Quick-Launch Apps](https://github.com/zelon88/HRCloud2/wiki/Quick-Launch-Apps)
-  2. [Recent Apps& Files](https://github.com/zelon88/HRCloud2/wiki/Recent-Apps-And-Files)
+  2. [Recent Apps & Files](https://github.com/zelon88/HRCloud2/wiki/Recent-Apps-And-Files)
 
 ***
 
