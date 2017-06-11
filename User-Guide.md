@@ -3,7 +3,7 @@
   2. Viewing your Cloud
 * ### "Home"
   1. Quick-Launch Apps
-  2. Recent Apps / Files
+  2. Recent Apps & Files
 *. ### "Apps"
   1. Installing Apps
   2. Uninstalling Apps
@@ -12,7 +12,7 @@
   1. Your Drive
   2. Uploading Files & Directories
   3. Deleting Files
-  4. Copying / Renaming Files
+  4. Copying & Renaming Files
   5. Archiving Files
   6. De-archiving Files
   7. Converting Files
