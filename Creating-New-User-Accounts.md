@@ -1,5 +1,7 @@
 [HRCloud2 Wiki](https://github.com/zelon88/HRCloud2/wiki) > [User Guide](https://github.com/zelon88/HRCloud2/wiki/User-Guide) > [Logging-In](https://github.com/zelon88/HRCloud2/wiki/Logging-In) > [Creating User Accounts](https://github.com/zelon88/HRCloud2/wiki/Creating-New-User-Accounts)
 
+***
+
 HRCloud2 requires WordPress for user creation, management, and authentication.
 
 ### Administrators 
