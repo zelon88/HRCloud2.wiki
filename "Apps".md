@@ -9,9 +9,9 @@
 
 ***
 
-![HRCloud2 "Home" Screen](https://github.com/zelon88/HRCloud2/blob/master/Screenshots/0_Home.png?raw=true)
+![HRCloud2 "Apps" Screen](https://github.com/zelon88/HRCloud2/blob/master/Screenshots/0_AppLauncher.png?raw=true)
 
 
 
-https://github.com/zelon88/HRCloud2/blob/master/Screenshots/0_AppLauncher.png?raw=true
+
 
