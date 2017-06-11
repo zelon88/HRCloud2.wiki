@@ -2,6 +2,12 @@
 
 ***
 
+* ## Home
+  1. [Quick-Launch Apps](https://github.com/zelon88/HRCloud2/wiki/Quick-Launch-Apps)
+  2. [Recent Apps& Files](https://github.com/zelon88/HRCloud2/wiki/Recent-Apps-And-Files)
+
+***
+
 ![HRCloud2 "Home" Screen](https://github.com/zelon88/HRCloud2/blob/master/Screenshots/0_Home.png?raw=true)
 
 The HRCloud2 User "_Home_" screen serves as the default landing page for HRCloud2. When a user visits a page they aren't supposed to, or whenever HRCloud2 has to redirect a user somewhere, this is where that user will go.
