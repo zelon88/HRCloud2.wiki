@@ -17,8 +17,6 @@ The HRCloud2 App Launcher is represented in the header menu as "_Apps_", and giv
 
 Administrators will have the ability to install and uninstall Apps from uploaded .zip files containing valid HRC2 Apps. If an App.zip file is not formatted correctly or added by an administrator it _will not_ be installed or used by HRCloud2.
 
-Administrators will also be given options to delete Apps. 
-
 Only administrators are able to install or uninstall Apps.
 
 Only administrators are able to view or launch Admin-Only Apps.
