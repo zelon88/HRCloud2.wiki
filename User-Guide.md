@@ -1,14 +1,14 @@
-* Logging-In
+* ### Logging-In
   1. Creating User Accounts
   2. Viewing your Cloud
-* "Home"
+* ### "Home"
   1. Quick-Launch Apps
   2. Recent Apps / Files
-*. "Apps"
+*. ### "Apps"
   1. Installing Apps
   2. Uninstalling Apps
   3. Launching Apps
-* "Drive"
+* ### "Drive"
   1. Your Drive
   2. Uploading Files
   3. Deleting Files
@@ -22,7 +22,7 @@
   11. Sharing Files with Friends
   12. Clipboard functions
   12. Search functions
-* "Settings"
+* ### "Settings"
   1. HRCloud2 Config File Setup
   2. Standard User Settings
   3. Administrator Settings
@@ -44,8 +44,8 @@
   19. "Clear Changes" Button
   20. "Load Defaults" Button
   21. "Save Changes" Button
-* "Logs"
+* ### "Logs"
   1. Viewing Logs
   2. Understanding Logfile Types
-* "Help"
+* ### "Help"
   1. Using Help Functions
