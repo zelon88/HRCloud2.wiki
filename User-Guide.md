@@ -10,7 +10,7 @@
   3. Launching Apps
 * ### "Drive"
   1. Your Drive
-  2. Uploading Files
+  2. Uploading Files & Directories
   3. Deleting Files
   4. Copying / Renaming Files
   5. Archiving Files
