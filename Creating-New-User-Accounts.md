@@ -12,4 +12,4 @@ If your HRCloud2 host has specified that users are not allowed to create their o
 
 ### Important note
 
-It is highly reccomended that public-facing HRCloud2 hosts employ proper HTTPS encryption on their web-services. If your HRCloud2 host does not support HTTPS, encourage them to look into it (and be weary of uploading sensitive information or passwords into their service).
+It is highly reccomended that public-facing HRCloud2 hosts employ proper HTTPS encryption on their web-services. If your HRCloud2 host does not support HTTPS, encourage them to look into it (_and be weary of uploading sensitive information or passwords into their service_).
