@@ -1,6 +1,6 @@
 * ### Logging-In
   1. Creating User Accounts
-  2. Viewing your Cloud
+  2. Viewing Your Cloud
 * ### "Home"
   1. Quick-Launch Apps
   2. Recent Apps & Files
