@@ -19,3 +19,5 @@ Beginners should read the following documents before installing or configuring H
 4. [How it works - Technical Description & Breakdown](https://github.com/zelon88/HRCloud2/wiki/Technical-Description-and-Breakdown)
 
 5. [FAQ](https://github.com/zelon88/HRCloud2/wiki/FAQ)
+
+6. [User Guide](https://github.com/zelon88/HRCloud2/wiki/User-Guide)
