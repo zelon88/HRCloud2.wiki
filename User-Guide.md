@@ -7,7 +7,7 @@
   2. [Viewing Your Cloud](https://github.com/zelon88/HRCloud2/wiki/Viewing-Your-Cloud)
 * ### ["Home"](https://github.com/zelon88/HRCloud2/wiki/%22Home%22)
   1. [Quick-Launch Apps](https://github.com/zelon88/HRCloud2/wiki/Quick-Launch-Apps)
-  2. Recent Apps & Files
+  2. [Recent Apps & Files](https://github.com/zelon88/HRCloud2/wiki/Recent-Apps-And-Files)
 * ### "Apps"
   1. Installing Apps
   2. Uninstalling Apps
