@@ -6,7 +6,7 @@ From the WordPress admin panel, go to the Users page and add a user account for 
 
 ### Standard Users
 
-If the service hosting HRCloud2 has allowed users to create their own accounts, visiting "_your_hosts_domain.com/wp-login.php?action=register_" into a new browser window you should be taken to the WordPress New-User Registration Page. From here you can specify a desired Username and an email where your temporary password will be emailed to you. It is highly recommended that you change this password to something you'll remember later.
+If the service hosting HRCloud2 has allowed users to create their own accounts, visiting "_your_hosts_domain.com/wp-login.php?action=register_" into a new browser window should redirect you to the WordPress "_New User Registration Page_". From here you can specify a desired Username and an email where your temporary password will be emailed to you. It is highly recommended that you change this password to something you'll remember later.
 
 If your HRCloud2 host has specified that users are not allowed to create their own accounts you will need to contact the host administrator to request an account be created for you.
 
