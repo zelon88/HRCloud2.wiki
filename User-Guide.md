@@ -1,4 +1,6 @@
 * Logging-In
+  1. Creating User Accounts
+  2. Viewing your Cloud
 * "Home"
   1. Quick-Launch Apps
   2. Recent Apps / Files
@@ -20,6 +22,30 @@
   11. Sharing Files with Friends
   12. Clipboard functions
   12. Search functions
-5. "Settings"
-6. "Logs"
-7. "Help"
+* "Settings"
+  1. HRCloud2 Config File Setup
+  2. Standard User Settings
+  3. Administrator Settings
+  4. "Color Scheme" Setting
+  5. "HRAI Visibility" Setting
+  6. "Clear User Cache" Button
+  7. Automatic Update Settings
+  8. "Automatic Update" Button
+  9. Manual Update Settings
+  10. "Download Update" Button
+  11. "Install Update" Button
+  12. "Clean Update" Button
+  13. "Compat Check" Button
+  14. "Virus Scanning" Setting
+  15. "High Performance A/V Scanning" Setting
+  16. "Thorough A/V Scanning" Setting
+  17. "Persistent A/V Scanning" Settin
+  18. "Scan Cloud" Button
+  19. "Clear Changes" Button
+  20. "Load Defaults" Button
+  21. "Save Changes" Button
+* "Logs"
+  1. Viewing Logs
+  2. Understanding Logfile Types
+* "Help"
+  1. Using Help Functions
