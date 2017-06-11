@@ -1,5 +1,7 @@
 [HRCloud2 Wiki](https://github.com/zelon88/HRCloud2/wiki) > [User Guide](https://github.com/zelon88/HRCloud2/wiki/User-Guide) > [Logging-In](https://github.com/zelon88/HRCloud2/wiki/Logging-In) > [Creating User Accounts](https://github.com/zelon88/HRCloud2/wiki/Creating-New-User-Accounts)
 
+HRCloud2 requires WordPress for user creation, management, and authentication.
+
 ### Administrators 
 
 From the WordPress admin panel, go to the Users page and add a user account for your new client. Alternatively administrators can go to the General tab of the WordPress "_Settings_" page and enable "_Anyone can create an account_" to allow users to create their own account with built-in WordPress features.
