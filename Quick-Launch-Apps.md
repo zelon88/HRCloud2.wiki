@@ -3,5 +3,4 @@
 ***
 ![Quick-Launch Apps](https://www.honestrepair.net/HRProprietary/Wikis/Resources/QLApps1.png)
 
- 1. Quick-Launch Apps
-  2. Recent Apps & Files
+Quick-Launch Apps give users access to the most common HRCloud2 features from their "[_Home_](https://github.com/zelon88/HRCloud2/wiki/%22Home%22)" page.
