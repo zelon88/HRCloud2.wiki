@@ -4,7 +4,7 @@
 
 * ### [Logging-In](https://github.com/zelon88/HRCloud2/wiki/Logging-In)
   1. [Creating New Accounts](https://github.com/zelon88/HRCloud2/wiki/Creating-New-User-Accounts)
-  2. Viewing Your Cloud
+  2. [Viewing Your Cloud](https://github.com/zelon88/HRCloud2/wiki/Viewing-Your-Cloud)
 * ### "Home"
   1. Quick-Launch Apps
   2. Recent Apps & Files
