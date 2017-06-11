@@ -1,4 +1,3 @@
-# HRCloud2 User Guide
 * ## Logging In
   1. [Creating User Accounts](https://github.com/zelon88/HRCloud2/wiki/Creating-New-User-Accounts)
   2. Viewing Your Cloud
