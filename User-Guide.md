@@ -4,7 +4,7 @@
 * ### "Home"
   1. Quick-Launch Apps
   2. Recent Apps & Files
-*. ### "Apps"
+* ### "Apps"
   1. Installing Apps
   2. Uninstalling Apps
   3. Launching Apps
