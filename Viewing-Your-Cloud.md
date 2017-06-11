@@ -4,7 +4,7 @@
 
 HRCloud2 is hosted (_by default_) in "_/HRProprietary/HRCloud2_" in the root of your hosted directory.
 
-Visting "_your-domain.com/HRProprietary/HRCloud2_" in a browser should re-direct you to the Cloud index that supports your device's resolution. Logged-In users will be taken directly to their Cloud home page. Non-logged-in users will be redirected to a WordPress login page where they can login to their account. If the administrator has given visitors the ability to create new accounts, there will also be a link to create a new account. 
+Visting "_your-domain.com/HRProprietary/HRCloud2_" in a browser should re-direct you to the Cloud index that supports your device's resolution. Logged-In users will be taken directly to their Cloud home page. Non-logged-in users will be redirected to a WordPress login page where they can login to their account. If the administrator has given visitors the ability to create new accounts, there will also be a link to create a new account. There will also be a link to recover a forgotten account.
 
 ### Important Note
 
