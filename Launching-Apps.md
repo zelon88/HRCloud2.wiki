@@ -5,6 +5,7 @@
 HRCloud2 can display and launch specific Apps to specific user-groups, either in a new specialized window or in the current HRCloud2 window. For more information about the technical details of HRCloud2 Apps visit the [HRCloud2 Apps Wiki Page](https://github.com/zelon88/HRCloud2/wiki/About-HRCloud2-Apps).
 
 1.To launch an installed HRCloud2 App in a new, specialized window click the button labelled #1 in the image below;
+
 2. To launch an installed HRCloud2 App in the current HRCloud2 Iframer window, click either of the buttons labelled #2 or #3 in the image below;
 
 ![HRCloud2 "Apps" Screen](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Launching_Apps1.png)
