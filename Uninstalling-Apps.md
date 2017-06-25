@@ -10,7 +10,7 @@ If you do see a "[trash can]" icon in the top-right corner of each installed App
 
 ![HRCloud2 "Apps" Screen, showing the trash-can icon for "Uninstalling Apps."](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Uninstalling_Apps1.png)
 
-Once the options menu for uninstalling an App is selected, the option to "Confirm Delete" will be shown. Selecting this button will permanently delete the selected App. Historical per-user App data and related log files may or may not be as decided by the App developer.
+Once the options menu for uninstalling an App is selected, the option to "Confirm Delete" will be shown. Selecting this button will permanently delete the selected App. Historical per-user App data and related log files may or may not be deleted as decided by the App developer.
 
 ![HRCloud2 "Apps" Screen, after pressing the "Uninstall App" trash-can icon.](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Uninstalling_Apps1.png)
 
