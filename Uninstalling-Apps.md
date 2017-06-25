@@ -8,7 +8,7 @@ Only admins are shown the options to Uninstall Apps within their AppLauncher. If
 
 If you do see a "[trash can]" icon in the top-right corner of each installed App, you are a logged-in Administrator. Clicking this button will expand the options menu for uninstalling an HRC2 App (shown below).
 
-![HRCloud2 "Apps" Screen, showing the trash-can icon for "Uninstalling Apps."](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Uninstall_Apps1.png)
+![HRCloud2 "Apps" Screen, showing the trash-can icon for "Uninstalling Apps."](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Uninstalling_Apps1.png)
 
-![HRCloud2 "Apps" Screen, after pressing the "Uninstall App" trash-can icon.](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Uninstall_Apps1.png)
+![HRCloud2 "Apps" Screen, after pressing the "Uninstall App" trash-can icon.](https://www.honestrepair.net/HRProprietary/Wikis/Resources/Uninstalling_Apps1.png)
 
