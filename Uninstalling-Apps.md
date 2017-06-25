@@ -2,7 +2,7 @@
 
 ***
 
-HRCloud2 can uninstall Apps that were installed via the HRCloud2 user-interface. Required Apps will can not be uninstalled via the user-interface.
+HRCloud2 can uninstall Apps that were installed via the HRCloud2 user-interface. Required Apps can not and will not be uninstalled via the user-interface.
 
 Only admins are shown the options to Uninstall Apps within their AppLauncher. If you do not see a "[trash can]" icon in the top-right corner of each installed App, you are not the HRCloud2 Administrator.
 
