@@ -64,6 +64,8 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 
 18. [Meshlab](http://www.meshlab.net/)
 
+19. [Dia](http://dia-installer.de/)
+
 
 ***
 
