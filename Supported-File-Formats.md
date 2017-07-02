@@ -100,6 +100,15 @@ _Supports disable maintain aspect ratio through API._
 
 ***
 
+**Drawing Files**
+
+1. .svg 
+2. .dxf 
+3. .fig  
+4. .vdx
+
+***
+
 ### OCR Support
 
 **HRCloud2 can convert images and .pdf files into documents full of formatted text.**
