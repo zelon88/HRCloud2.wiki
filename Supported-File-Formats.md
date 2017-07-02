@@ -83,8 +83,6 @@ _Supports disable maintain aspect ratio through API._
 5. Pdf
 6. Gif
 
-***
-
 **3D Model Formats** 
 
 1. 3ds
@@ -97,8 +95,6 @@ _Supports disable maintain aspect ratio through API._
 8. Dxf
 9. U3d
 10. Vrml
-
-***
 
 **Drawing Files**
 
