@@ -1,4 +1,4 @@
-The following is a list of dependencies which may be required ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed the latest version of HRCloud2 you can safely uninstall these applications.)
+The following is a list of dependencies which may be required ONLY BY older versions of HRCloud2 and their corresponding websites. (NOTE: If you have installed HRCloud2 v1.0 or later you can safely uninstall these applications.)
 
 
 1. [OpenCV 2.4](http://opencv.org/)
