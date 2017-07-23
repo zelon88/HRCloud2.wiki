@@ -67,6 +67,8 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 
 19. [Dia](http://dia-installer.de/)
 
+20. [Pandoc](https://pandoc.org/)
+
 
 ***
 
