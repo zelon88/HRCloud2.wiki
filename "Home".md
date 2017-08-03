@@ -16,4 +16,4 @@ The "_Home_" page is the only HRCloud2 page where HRAI will be displayed regardl
 
 On the header menu of HRCloud2, the "_Home_" page is referred to and represented by the word "_Cloud_". 
 
-Open-source developers and HRCloud2 developers are encouraged to create and share their own "_Home_" landing pages as well as their own "_index.html_" automatic-indexer rules. Creating your own "_Home_" pages and adding your own rules for specific devices will give Administrators the ability to customize their HRCloud2 installations for their clients or markets.
+Developers are encouraged to create and share their own "_Home_" landing pages as well as their own "_index.html_" automatic-indexer rules. Creating your own "_Home_" pages and adding your own rules for specific devices will give Administrators the ability to customize their HRCloud2 installations for their clients or markets.
