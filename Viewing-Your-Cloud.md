@@ -13,5 +13,5 @@ WordPress is a self-hosted CMS platform that gives administrators and webmasters
 * Common differences to account creation and/or login procedures include...
   1. Acceptance of a TOS or Privacy Policy.
   2. Captcha fields.
-  3. Additional personal information requests. (_Some services may ask for name, address, or phone numbers. (This is not a feature of HRCloud2, and HRCloud2 does not require such information by default to run properly._)
+  3. Additional personal information requests. (_Some services may ask for name, address, or phone numbers. This is not a feature of HRCloud2, and HRCloud2 does not require such information by default to run properly._)
   
