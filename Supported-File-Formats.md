@@ -26,8 +26,6 @@ _Supports specific bitrate through the API._
 
 **Document Formats**
 
-_A "cron" or "daemon" is required for "unoconv -l" to enable document conversions._
-
 1. Doc
 2. Docx
 3. Txt
