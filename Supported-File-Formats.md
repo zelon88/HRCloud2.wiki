@@ -4,7 +4,7 @@ The following is a list of file formats that HRCloud2 can handle and manipulate.
 
 ### Upload Support
 
-HRCloud2 should be able to handle the upload of any filetype. Sensitive filetypes (web-application development related) that could cause issues when passed by HRCloud2 may be disallowed.
+HRCloud2 should be able to handle the upload of any filetype except .php, .html, and other web-application development related files that could cause issues when passed by HRCloud2.
 
 ***
 
