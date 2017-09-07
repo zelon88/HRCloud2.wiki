@@ -19,10 +19,20 @@ _Supports specific bitrate through the API._
 1. Mp2
 2. Mp3
 3. Avi
-4. Aac
+4. Flac
 5. Ogg
 6. Wav
 7. Wma
+
+**Video Formats**
+
+1. 3gp 
+2. Mkv 
+3. Avi 
+4. Mp4
+5. Flv
+6. Mpeg
+7. Wmv
 
 **Document Formats**
 
