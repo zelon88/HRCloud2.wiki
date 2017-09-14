@@ -71,6 +71,9 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 20. [HandBrake (and HandBrake-CLI)](https://handbrake.fr/)
 
 
+21. [Pandoc] (https://pandoc.org/)
+
+
 ***
 
 
