@@ -8,7 +8,7 @@ The following is a list of applications required or in-use by HRCloud2 and their
 
 * Any 32-bit (x86) or 64-bit (x64) PC or RISC with a Debian-Linux based operating system. (multi-core CPU recommended)
 * At least 512mb of RAM. (1gb recommended) 
-* At least 512mb of disk space is recommended in the installation directory of HRCloud2 for storage of log and cache files. (1gb recommended)
+* At least 512mb of disk space is recommended in the installation directory of HRCloud2 for storage of log,  cache, & temp files. (1gb recommended)
 * At least 3gb of disk space is recommended in the CloudLoc directory for storage of user-uploaded data. The more storage space for user-uploaded data; the better. (1tb+ recommended)
 
 
