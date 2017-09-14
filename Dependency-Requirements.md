@@ -22,7 +22,7 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 
 
 
-1. [Ubuntu](http://www.ubuntu.com/download)
+1. [Ubuntu](http://www.ubuntu.com/download) (Or other Debian-Linux based O/S)
 
 
 2. [Apache2.4](https://www.apache.org/)
