@@ -85,6 +85,15 @@ The following is a list of the 3rd party projects that are required by HRCloud2.
 21. [Pandoc](https://pandoc.org/)
 
 
+22. [NPM](https://www.npmjs.com/)
+
+
+23. [Node.js](https://nodejs.org/en/)
+
+
+24. [Nativefier](https://github.com/jiahaog/nativefier)
+
+
 ***
 
 
