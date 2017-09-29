@@ -30,6 +30,8 @@ For a more detailed breakdown at how HRCloud2 works, see "[How HRCloud2 works - 
 ## About HRAI
 HRAI was designed initially to test the feasibility of a load-balancing personal assistant that would run plain speech commands for the user, and also as a "guilty pleasure" testing ground for new tricks and general-purpose AI experiments. It was initially started in 2015, ported to HRCloud2 in 2016 and overhauled several times since.
 
+HRAI includes many lines of experimental code commented out, allowing developers the ability to build upon our wildest concepts and experiments at home. Commented (non-functional) experiments include load-balancing, chatbot, and general-purpose AI related code.
+
 
 ## About AppLauncher
 AppLauncher was designed to provide HRC2 with a safe and predictable opening for modular code, applications, and features. HRCloud2 Apps are unique because they are extremely simple and easy for anybody of any coding experience to make. Any web language is supported, and as an added bonus PHP developers have access to [WordPress functions](https://codex.wordpress.org/Function_Reference) to call in their projects. Create a WordPress website with HRCloud2 pulling the strings, or don't and run HRCloud2 as a standalone Cloud platform. Create end-user apps and install them with just a few clicks. 
