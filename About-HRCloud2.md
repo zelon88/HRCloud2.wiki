@@ -30,7 +30,7 @@ For a more detailed breakdown at how HRCloud2 works, see "[How HRCloud2 works - 
 ## About HRAI
 HRAI was designed initially to test the feasibility of a load-balancing personal assistant that would run plain speech commands for the user, and also as a "guilty pleasure" testing ground for new tricks and general-purpose AI experiments. It was initially started in 2015, ported to HRCloud2 in 2016 and overhauled several times since.
 
-HRAI includes many lines of experimental code commented out, allowing developers the ability to build upon our wildest concepts and experiments at home. Commented (non-functional) experiments include load-balancing, chatbot, and general-purpose AI related code.
+HRAI includes many lines of experimental code "commented out", allowing developers the ability to build upon our wildest concepts and experiments at home. "Commented" (non-functional) experiments include load-balancing, chatbot, and general-purpose AI related code.
 
 
 ## About AppLauncher
