@@ -5,7 +5,7 @@ Apps, just like on any platform, are the bread-and-butter of what you do on a sp
 HRCloud2 allows admins to add and remove Apps from simple archive packages through the AppLauncher page with just a few clicks. Currently only ".zip" archives are supported, although admins are invited to try any archive format if the contents meet the criteria for an HRCloud2 App (see below). It also allows controlled exposure of installed Apps to specific users (Admin or non-Admin Apps supported). 
 
 
-As with all other HRCloud2 features and functionality, App developers are not expected to interact with a database. HRCloud2 utilizes as much "noSQL" philosophy as possible. To that end, none of the default apps require database results to function. It is highly reccomended (although not required) that App developers refrain from storing App related data in the WordPress database.
+As with all other HRCloud2 features and functionality, App developers are not expected to interact with a database. HRCloud2 utilizes as much "noSQL" philosophy as possible. To that end, none of the default apps require database results to function. It is highly recommended (although not required) that App developers refrain from storing App related data in the WordPress database.
 
 
 ## What makes an App... An app?
