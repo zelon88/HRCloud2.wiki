@@ -10,3 +10,4 @@ The following is a list of Apps that are included with HRCloud2. These Apps can 
 * ServStat - Create a list of internal or external servers that your HRCloud2 server can monitor the status of. 
 * ServMonitor - View statistics and status of your server! Like voltage, temperature, utilization, and more.
 * PHP-AV - Highly customized pure PHP anti-virus, anti-malware & anti-vulnerability scanner and definition library. Can be used to target user Cloud files.
+* Pell - Create, edit, and save Office files and document formats of all types. Open a .docx, edit what you need, and save it as a .rtf! 
