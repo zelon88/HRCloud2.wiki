@@ -12,8 +12,8 @@
   1. [Installing Apps](https://github.com/zelon88/HRCloud2/wiki/Installing-Apps)
   2. [Uninstalling Apps](https://github.com/zelon88/HRCloud2/wiki/Uninstalling-Apps)
   3. [Launching Apps](https://github.com/zelon88/HRCloud2/wiki/Launching-Apps)
-* ### "Drive"
-  1. Your Drive
+* ### ["Drive"](https://github.com/zelon88/HRCloud2/wiki/%22Drive%22)
+  1. [Your Drive](https://github.com/zelon88/HRCloud2/wiki/Your-Drive)
   2. Uploading Files & Directories
   3. Deleting Files
   4. Copying & Renaming Files
