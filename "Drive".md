@@ -3,8 +3,6 @@
 ***
 
 * ## Apps
-  1. [Installing Apps](https://github.com/zelon88/HRCloud2/wiki/Installing-Apps)
-  2. [Uninstalling Apps](https://github.com/zelon88/HRCloud2/wiki/Uninstalling-Apps)
-  3. [Launching Apps](https://github.com/zelon88/HRCloud2/wiki/Launching-Apps)
+  1. [Your Drive](https://github.com/zelon88/HRCloud2/wiki/Your-Drive)
 
 ***
