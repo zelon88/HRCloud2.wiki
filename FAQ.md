@@ -42,7 +42,7 @@ Q: Does HRCloud2 use or connect to any 3rd party servers?
 >A: HRCloud2 can, per administrator preference, connect to ClamAV to download the latest A/V definitions AND / OR Github to download and install official HRCloud2 updates. Other than these TWO external sources, HRCloud2 WILL NEVER connect to any external servers. 
 
 Q: Can my friends store their data on my HRCloud2 server?
->A: Yes! You can create an account for your friends using the WordPress admin interface and when they log into your server and visit your HRCLoud2 server address they will be greeted with a fresh, clean Cloud Drive just for them! HRCloud2 will create all the directories it needs to keep your friends data safe, secure, and separate from everyone elses. When they visit their Logs and Settings pages they will be able to tweak preferences and see logs specific to their account only.
+>A: Yes! You can create an account for your friends using the WordPress admin interface and when they log into your server and visit your HRCloud2 server address they will be greeted with a fresh, clean Cloud Drive just for them! HRCloud2 will create all the directories it needs to keep your friends data safe, secure, and separate from everyone elses. When they visit their Logs and Settings pages they will be able to tweak preferences and see logs specific to their account only.
 
 Q: Got any ideas for implementation?
 > A: The possibilities are endless (advanced setup required)!
