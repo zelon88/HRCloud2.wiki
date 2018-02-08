@@ -113,6 +113,9 @@ The following is a list of the 3rd party projects that were modified to be used 
 4. [getid3 (included)](http://www.getid3.org/)
 
 
+5. [meSpeak (included)](https://github.com/mikolalysenko/mespeak)
+
+
 
 
 
