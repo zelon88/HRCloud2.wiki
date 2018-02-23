@@ -21,7 +21,7 @@ Only administrators are able to install or uninstall Apps.
 
 Only administrators are able to view or launch Admin-Only Apps.
 
-An Admin-Only App is any App where the "_Permissions_" variable within the App is set to a value greater than "_1_".
+An Admin-Only App is any App where the "_Permissions_" variable within the App is set to a value greater than or equal to "_1_".
 
 ### Standard Users
 
