@@ -109,10 +109,10 @@ _Supports disable maintain aspect ratio through API._
 _Can output drawing files to image formats._
 _Can convert between any of the following..._
 
-1. .svg 
-2. .dxf 
-3. .fig  
-4. .vdx
+1. svg 
+2. dxf 
+3. fig  
+4. vdx
 
 ***
 
