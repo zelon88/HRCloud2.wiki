@@ -1,8 +1,3 @@
-The following is a list of applications required or in-use by HRCloud2 and their corresponding websites.
-
-***
-
-
 ## Minimum Hardware Requirements
 
 
