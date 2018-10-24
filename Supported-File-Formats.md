@@ -23,6 +23,8 @@ _Supports specific bitrate through the API._
 5. Ogg
 6. Wav
 7. Wma
+8. M4a
+9. M4p (input only)
 
 **Video Formats**
 
@@ -33,6 +35,7 @@ _Supports specific bitrate through the API._
 5. Flv
 6. Mpeg
 7. Wmv
+8. M4v (input only)
 
 **Document Formats**
 
@@ -144,8 +147,13 @@ _OCR Operations support the following output formats..._
 
 **HRCloud2 can create proprietary .Playlist files containing user-selected music in a streamable format alongside the album art and ID3 tags.**
 
-1. Mp3
-2. Avi
-3. Ogg
-4. Wav
+1. Mp2
+3. Mp3
+2. Wma
+3. Wav
+4. Ogg
+5. Aac
+6. Flac
+7. M4a
+8. M4p
 
