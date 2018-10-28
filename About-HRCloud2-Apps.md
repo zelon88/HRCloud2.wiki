@@ -79,9 +79,12 @@ _The following are requirements for Apps to be properly installed and recognized
 
 
 3. You may use POST or GET inputs to specify stylesheets. 
-> For example: 
+> // For example: 
+> 
 > $_POST['minStyles'] = 'checked';
-> Is the same as:
+> 
+> // Is the same as:
+> 
 > $minStyles = 1;
 
 
