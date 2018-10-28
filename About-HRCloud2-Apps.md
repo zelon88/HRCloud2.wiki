@@ -88,7 +88,7 @@ _The following are requirements for Apps to be properly installed and recognized
 > $minStyles = 1;
 
 
-4. If the $minStyles or $maxStyles variables are used; commonCore should be loaded within the HTML <head> section of the App. Otherwise HTML errors may occur and stylesheets may not load properly on the client browser.
+4. If the $minStyles or $maxStyles variables are used; commonCore should be loaded inside the < head > tags of the App's HTML code. Otherwise HTML errors may occur and stylesheets may not load properly on the client browser.
 
 
 5. commonCore automatically loads sanitizationCore. So there's no need to load both of them.
