@@ -94,7 +94,7 @@ _The following are requirements for Apps to be properly installed and recognized
 5. commonCore automatically loads sanitizationCore. So there's no need to load both of them.
 
 
-6. cloudCore, appCore, guiCore and securityCore automatically load commonCore. So there's no need to load commonCore if you're loading one of these.
+6. cloudCore, appCore, guiCore, compatibilityCore, and securityCore automatically load commonCore. So there's no need to load commonCore if you're loading one of these.
 
 
 7. The HRCloud2 AppLauncher window is 810px wide. The HRCloud2 AppLauncher launches apps in their own scrollable 650px wide custom browser windows. You should try to optimize any Apps you develop for these resolutions. The chance always exists that a user could choose to launch the app in a full-screen window themselves. Try to develop flexible, responsive, and simple HRCloud2 Apps.
