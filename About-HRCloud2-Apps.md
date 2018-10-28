@@ -15,6 +15,10 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 ## The App Format
 
 
+### Requirements
+_The following are requirements for Apps to be properly installed and recognized._
+
+
 1. An "App" must have a .php file with the SAME EXACT name as the directory for the App. (Ex: Notes/Notes.php or Calculator/Calculator.php)
 
 
@@ -57,7 +61,37 @@ Apps can be any language, but there are some special requirements that HRCloud2 
 7. An App can have an Icon file that is any size .png file, however it will be re-sized to 60px X 60px when displayed in the AppLauncher. App Icons must be located in the root App directory and have the EXACT SAME name as the "App.php" file and the App directory. If no App Icon is included with an App, a default App Icon is used instead.
 
 
-8. If one or more of these conditions are not met, HRCloud2 may not detect or properly install your App.
+8. If one or more of the above conditions are not met, HRCloud2 may not detect or properly install your App.
 
 
-9. The HRCloud2 AppLauncher window is 810px wide. The HRCloud2 AppLauncher launches apps in their own scrollable 650px wide custom browser windows. You should try to optimize any Apps you develop for these resolutions. The chance always exists that a user could choose to launch the app in a full-screen window themselves. Try to develop flexible, responsive, and simple HRCloud2 Apps.
+### Using Cores Within Apps
+
+
+1. HRCloud2 Apps have access to all global variables within the cores that they load. Like $date, $Time, $UserID, $CloudUsrDir, ect. To load a core use;
+>require('/path/to/commonCore.php');
+
+
+2. The commonCore will specify multiple stylesheets and the desired user color. To control which stylesheets are generated within an app, declare any combination of the following variables BEFORE loading commonCore.php.
+ $noStyles
+ $minStyles
+ $maxStyles
+ $allStyles
+
+
+3. You may use POST or GET inputs to specify stylesheets. 
+> For example: 
+> $_POST['minStyles'] = 'checked';
+> Is the same as:
+> $minStyles = 1;
+
+
+4. If the $minStyles or $maxStyles variables are used; commonCore should be loaded within the HTML <head> section of the App. Otherwise HTML errors may occur and stylesheets may not load properly on the client browser.
+
+
+5. commonCore automatically loads sanitizationCore. So there's no need to load both of them.
+
+
+6. cloudCore, appCore, guiCore and securityCore automatically load commonCore. So there's no need to load commonCore if you're loading one of these.
+
+
+7. The HRCloud2 AppLauncher window is 810px wide. The HRCloud2 AppLauncher launches apps in their own scrollable 650px wide custom browser windows. You should try to optimize any Apps you develop for these resolutions. The chance always exists that a user could choose to launch the app in a full-screen window themselves. Try to develop flexible, responsive, and simple HRCloud2 Apps.
